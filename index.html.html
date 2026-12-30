@@ -1,0 +1,2086 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>書本山怪獸大討伐：紙飛機精熟戰（108題完整去重・頒獎典禮升級版）</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;background:linear-gradient(180deg,#BAE6FD 0%,#E0F2FE 48%,#FEF9C3 100%);min-height:100vh;color:#1E293B;overflow-x:hidden;}
+.hidden{display:none!important;}
+.topbar{position:sticky;top:0;z-index:40;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:8px 16px;background:linear-gradient(90deg,#1E3A8A,#2563EB);color:#FFF;box-shadow:0 4px 14px rgba(15,23,42,.22);}
+.tb-t{font-size:18px;font-weight:900;letter-spacing:.5px;display:flex;align-items:center;gap:6px;}
+.tb-a{display:flex;flex-wrap:wrap;align-items:center;gap:6px;}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:5px 11px;border-radius:999px;font-size:13px;font-weight:900;background:#0F172A;color:#FFF;cursor:pointer;border:2px solid rgba(255,255,255,.35);}
+.wrap{max-width:1280px;margin:0 auto;padding:12px 14px 28px;}
+.card{background:#FFFDF7;border:3px solid #93C5FD;border-radius:20px;padding:16px;box-shadow:0 8px 24px rgba(30,58,138,.12);}
+.home{max-width:760px;margin:20px auto;text-align:center;}
+.pill{display:inline-block;background:#FEF3C7;color:#92400E;border:2px solid #F59E0B;border-radius:999px;padding:4px 14px;font-weight:900;font-size:13px;}
+.r-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;}
+.role-card{background:linear-gradient(180deg,#FFFFFF,#F0F9FF);border:3px solid #60A5FA;border-radius:18px;padding:20px 16px;cursor:pointer;transition:transform .16s,box-shadow .16s;}
+.role-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(37,99,235,.18);}
+.role-card.stu-c{background:linear-gradient(180deg,#FFFFFF,#ECFDF5);border-color:#34D399;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:none;border-radius:14px;padding:10px 18px;font-family:inherit;font-size:16px;font-weight:900;color:#FFF;cursor:pointer;transition:transform .12s,filter .12s;box-shadow:0 4px 0 rgba(0,0,0,.22);user-select:none;}
+.btn:hover{filter:brightness(1.06);}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.22);}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none;}
+.b-sm{padding:6px 11px;font-size:13px;border-radius:10px;box-shadow:0 3px 0 rgba(0,0,0,.2);}
+.b-blue{background:linear-gradient(180deg,#3B82F6,#1D4ED8);}
+.b-green{background:linear-gradient(180deg,#22C55E,#15803D);}
+.b-orange{background:linear-gradient(180deg,#FB923C,#EA580C);}
+.b-red{background:linear-gradient(180deg,#F87171,#DC2626);}
+.b-purple{background:linear-gradient(180deg,#A855F7,#7E22CE);}
+.b-teal{background:linear-gradient(180deg,#14B8A6,#0F766E);}
+.b-gray{background:linear-gradient(180deg,#64748B,#475569);}
+.field{margin-bottom:12px;text-align:left;}
+.field label{display:block;font-size:14px;font-weight:900;color:#1E3A8A;margin-bottom:5px;}
+.field input,.field select,.field textarea{width:100%;padding:10px 12px;border:3px solid #CBD5E1;border-radius:12px;font-family:inherit;font-size:16px;font-weight:800;color:#0F172A;background:#FFF;outline:none;}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#2563EB;box-shadow:0 0 0 3px rgba(37,99,235,.16);}
+.hp-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.hp-b{border:3px solid #CBD5E1;background:#FFF;border-radius:14px;padding:9px 6px;cursor:pointer;text-align:center;font-family:inherit;transition:all .15s;}
+.hp-b .n{font-size:18px;font-weight:900;color:#1E293B;}
+.hp-b .s{font-size:12px;font-weight:800;color:#64748B;}
+.hp-b.sel{border-color:#EA580C;background:#FFF7ED;box-shadow:0 0 0 3px rgba(234,88,12,.22);}
+.hp-b.sel .n{color:#C2410C;}
+.lobby-g{display:grid;grid-template-columns:1.05fr 1fr;gap:14px;align-items:start;}
+.qr-holder{display:flex;justify-content:center;align-items:center;min-height:110px;margin:8px auto;padding:8px;background:#FFF;border:2px solid #E2E8F0;border-radius:14px;width:fit-content;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;max-height:240px;overflow-y:auto;padding:4px 0;}
+.chip{display:inline-flex;align-items:center;gap:4px;background:#DBEAFE;color:#1E3A8A;border:2px solid #60A5FA;border-radius:999px;padding:4px 11px;font-size:14px;font-weight:900;}
+.chip.bot{background:#F3E8FF;color:#6B21A8;border-color:#C084FC;}
+
+/* 戰場與書本山怪獸 */
+.battle-g{display:grid;grid-template-columns:1fr 340px;gap:12px;align-items:start;}
+.arena{position:relative;background:linear-gradient(180deg,#7DD3FC 0%,#BAE6FD 48%,#86EFAC 49%,#4ADE80 100%);border:4px solid #2563EB;border-radius:22px;overflow:hidden;box-shadow:0 10px 26px rgba(15,23,42,.18);}
+.arena.stu{max-height:270px;}
+.hp-hud{position:relative;z-index:5;padding:10px 14px 6px;background:linear-gradient(180deg,rgba(15,23,42,.72),rgba(15,23,42,.22));color:#FFF;}
+.hp-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:900;font-size:16px;margin-bottom:5px;}
+.hp-bar{width:100%;height:26px;background:rgba(15,23,42,.65);border:3px solid #FFF;border-radius:999px;overflow:hidden;position:relative;}
+.hp-fill{height:100%;width:100%;background:linear-gradient(90deg,#EF4444,#F59E0B,#22C55E);transition:width .35s ease;border-radius:999px;}
+.hp-txt{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;color:#FFF;text-shadow:0 1px 3px rgba(0,0,0,.9);}
+.arena-svg{display:block;width:100%;height:auto;max-height:540px;}
+.arena.stu .arena-svg{max-height:208px;}
+#boss-m{transform-box:fill-box;transform-origin:center bottom;}
+@keyframes bHit{0%{transform:translate(0,0) scale(1)}20%{transform:translate(-14px,-6px) rotate(-4deg) scale(1.04);filter:brightness(1.5)}45%{transform:translate(14px,3px) rotate(4deg);filter:hue-rotate(-25deg)}70%{transform:translate(-8px,0) rotate(-2deg)}100%{transform:translate(0,0) scale(1)}}
+@keyframes bHeal{0%{transform:scale(1)}40%{transform:scale(1.07);filter:drop-shadow(0 0 18px #10B981)}100%{transform:scale(1)}}
+@keyframes aura{0%{opacity:.95;transform:scale(.55)}100%{opacity:0;transform:scale(1.55)}}
+@keyframes floatUp{0%{opacity:1;transform:translate(-50%,0) scale(.75)}25%{opacity:1;transform:translate(-50%,-18px) scale(1.18)}100%{opacity:0;transform:translate(-50%,-72px) scale(.95)}}
+@keyframes orbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.b-hit{animation:bHit .52s ease!important;}
+.b-heal{animation:bHeal .58s ease!important;}
+.aura-a{animation:aura .8s ease-out forwards;transform-box:fill-box;transform-origin:center center;}
+.orb{animation:orbFloat 2.6s ease-in-out infinite;transition:opacity .45s,transform .45s;}
+.orb.gone{opacity:0;transform:translateY(70px) rotate(45deg);animation:none;}
+.fdmg-layer{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:12;overflow:hidden;}
+.fdmg{position:absolute;left:50%;top:34%;text-align:center;animation:floatUp 1.05s ease-out forwards;white-space:nowrap;}
+.fdmg .fm{font-size:38px;font-weight:900;letter-spacing:1px;text-shadow:-2px -2px 0 #FFF,2px -2px 0 #FFF,-2px 2px 0 #FFF,2px 2px 0 #FFF,0 4px 10px rgba(0,0,0,.35);}
+.fdmg.hit .fm{color:#DC2626;}
+.fdmg.heal .fm{color:#059669;}
+.fdmg .fs{display:inline-block;margin-top:2px;background:rgba(15,23,42,.82);color:#FEF08A;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:900;}
+
+/* 加大美化排行榜 */
+.rk-panel{background:linear-gradient(180deg,#FFFFFF,#F8FAFC);border:4px solid #3B82F6;border-radius:22px;padding:18px;box-shadow:0 12px 30px rgba(30,58,138,.16);}
+.r-hd{display:grid;grid-template-columns:68px 1fr 175px 90px 128px;font-size:17px;font-weight:900;color:#475569;padding:8px 14px;border-bottom:3px solid #CBD5E1;margin-bottom:8px;align-items:center;}
+.r-row{display:grid;grid-template-columns:68px 1fr 175px 90px 128px;align-items:center;gap:8px;padding:12px 14px;border-radius:16px;margin-bottom:8px;background:#EFF6FF;font-size:21px;font-weight:900;box-shadow:0 3px 8px rgba(15,23,42,.06);transition:transform .2s;}
+.r-row.t1{background:linear-gradient(90deg,#FEF3C7,#FDE68A);border:3px solid #F59E0B;box-shadow:0 4px 16px rgba(245,158,11,.32);}
+.r-row.t2{background:linear-gradient(90deg,#F1F5F9,#E2E8F0);border:3px solid #94A3B8;box-shadow:0 4px 12px rgba(148,163,184,.28);}
+.r-row.t3{background:linear-gradient(90deg,#FFEDD5,#FED7AA);border:3px solid #F97316;box-shadow:0 4px 12px rgba(249,115,22,.24);}
+.r-row.t4{background:linear-gradient(90deg,#ECFDF5,#D1FAE5);border:3px solid #10B981;}
+.r-row.t5{background:linear-gradient(90deg,#F0F9FF,#E0F2FE);border:3px solid #0EA5E9;}
+.rk-badge{width:48px;height:48px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;background:#CBD5E1;color:#1E293B;}
+.t1 .rk-badge{background:linear-gradient(135deg,#FDE047,#D97706);color:#FFF;box-shadow:0 0 12px rgba(245,158,11,.7);}
+.t2 .rk-badge{background:linear-gradient(135deg,#E2E8F0,#64748B);color:#FFF;}
+.t3 .rk-badge{background:linear-gradient(135deg,#FDBA74,#EA580C);color:#FFF;}
+.t4 .rk-badge{background:linear-gradient(135deg,#34D399,#059669);color:#FFF;}
+.t5 .rk-badge{background:linear-gradient(135deg,#38BDF8,#0284C7);color:#FFF;}
+.r-nm-c{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex;align-items:center;gap:8px;font-size:23px;color:#0F172A;}
+.dot{width:13px;height:13px;border-radius:50%;flex-shrink:0;border:2px solid rgba(0,0,0,.2);}
+.r-ow{display:flex;gap:6px;justify-content:center;font-size:15px;}
+.ok-b{background:#DCFCE7;color:#15803D;border:2px solid #4ADE80;padding:3px 9px;border-radius:999px;font-weight:900;white-space:nowrap;}
+.no-b{background:#FEE2E2;color:#B91C1C;border:2px solid #F87171;padding:3px 9px;border-radius:999px;font-weight:900;white-space:nowrap;}
+.r-acc{text-align:center;font-size:18px;color:#334155;font-weight:900;}
+.r-sc{text-align:right;color:#B45309;font-weight:900;font-size:26px;text-shadow:0 1px 0 #FFF;}
+
+/* 戰鬥中神秘鎖定面板與即時動態 */
+.mys-box{background:linear-gradient(135deg,#1E1B4B,#312E81);color:#FFF;border-radius:16px;padding:14px;text-align:center;border:3px solid #818CF8;margin-bottom:10px;}
+.mys-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px;}
+.mys-c{background:rgba(255,255,255,.14);border-radius:10px;padding:6px 4px;}
+.mys-c .v{font-size:18px;font-weight:900;color:#FDE047;}.mys-c .k{font-size:11px;color:#E0E7FF;}
+.feed-list{max-height:220px;overflow-y:auto;display:flex;flex-direction:column;gap:5px;}
+.feed-it{padding:6px 9px;border-radius:10px;font-size:13px;font-weight:800;background:#F1F5F9;border-left:4px solid #3B82F6;color:#1E293B;}
+.feed-it.hit{background:#ECFDF5;border-left-color:#10B981;color:#065F46;}
+.feed-it.heal{background:#FEF2F2;border-left-color:#EF4444;color:#991B1B;}
+
+/* 盛大頒獎典禮舞台 */
+.cer-wrap{background:radial-gradient(circle at top,#312E81,#0F172A 72%);color:#FFF;border:4px solid #F59E0B;border-radius:24px;padding:22px 18px;text-align:center;box-shadow:0 14px 36px rgba(15,23,42,.45);}
+.cer-title{font-size:34px;font-weight:900;color:#FDE047;text-shadow:0 3px 12px rgba(245,158,11,.6);margin-bottom:8px;}
+.spot-card{max-width:660px;margin:12px auto;background:linear-gradient(135deg,#FFFBEB,#FEF3C7);color:#1E293B;border:5px solid #F59E0B;border-radius:24px;padding:22px 18px;box-shadow:0 0 36px rgba(250,204,21,.55);animation:spotPop .55s cubic-bezier(.18,.89,.32,1.28);}
+.spot-card.me-win{border-color:#22C55E;box-shadow:0 0 42px rgba(34,197,94,.75);}
+@keyframes spotPop{0%{opacity:0;transform:scale(.6) translateY(24px)}100%{opacity:1;transform:scale(1) translateY(0)}}
+.spot-rk{font-size:26px;font-weight:900;color:#B45309;}
+.spot-nm{font-size:44px;font-weight:900;color:#1E3A8A;margin:6px 0;}
+.spot-sc{font-size:32px;font-weight:900;color:#DC2626;margin-bottom:8px;}
+.stage5{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end;max-width:1020px;margin:18px auto 12px;}
+.st-slot{border-radius:18px;padding:12px 6px;text-align:center;transition:all .4s ease;min-height:142px;display:flex;flex-direction:column;justify-content:center;align-items:center;}
+.st-slot.locked{background:rgba(255,255,255,.1);border:3px dashed rgba(253,224,71,.55);color:#FDE047;}
+.st-slot.open{background:#FFF;color:#0F172A;border:4px solid #60A5FA;box-shadow:0 8px 20px rgba(0,0,0,.28);animation:spotPop .45s ease;}
+.st-slot.open.r1{min-height:212px;background:linear-gradient(180deg,#FEF9C3,#FDE047);border-color:#F59E0B;box-shadow:0 0 28px rgba(250,204,21,.75);}
+.st-slot.open.r2{min-height:184px;background:linear-gradient(180deg,#F8FAFC,#E2E8F0);border-color:#94A3B8;}
+.st-slot.open.r3{min-height:168px;background:linear-gradient(180deg,#FFF7ED,#FED7AA);border-color:#F97316;}
+.st-slot.open.r4{min-height:152px;background:linear-gradient(180deg,#ECFDF5,#A7F3D0);border-color:#10B981;}
+.st-slot.open.r5{min-height:144px;background:linear-gradient(180deg,#F0F9FF,#BAE6FD);border-color:#0EA5E9;}
+.btn-rev{background:linear-gradient(135deg,#F59E0B,#EF4444);color:#FFF;font-size:24px;padding:16px 32px;border-radius:18px;box-shadow:0 6px 0 #991B1B,0 0 22px rgba(245,158,11,.6);border:3px solid #FEF08A;}
+
+/* 全螢幕 / 劇院模式優化 */
+body.is-fs .wrap{max-width:100%;padding:6px 14px;}
+body.is-fs .topbar{padding:5px 14px;}
+body.is-fs .battle-g{grid-template-columns:1fr 370px;}
+body.is-fs .arena-svg{max-height:74vh;}
+body.is-fs .r-row{font-size:24px;padding:14px 18px;}
+body.is-fs .r-nm-c{font-size:26px;}
+body.is-fs .r-sc{font-size:30px;}
+
+/* 學生作答區 */
+.stu-hud{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;background:#FFF;border:3px solid #60A5FA;border-radius:14px;padding:8px 12px;margin:8px 0;font-weight:900;font-size:15px;}
+.q-card{background:#FFFDF7;border:4px solid #3B82F6;border-radius:20px;padding:16px;box-shadow:0 8px 20px rgba(30,58,138,.12);}
+.q-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:13px;font-weight:900;}
+.q-tag{background:#DBEAFE;color:#1D4ED8;padding:3px 10px;border-radius:999px;}
+.q-tag.retry{background:#FEE2E2;color:#B91C1C;}
+.q-txt{font-size:21px;font-weight:900;line-height:1.5;color:#0F172A;margin-bottom:14px;}
+.opt-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.opt-b{border:3px solid #93C5FD;background:#FFF;color:#0F172A;border-radius:16px;padding:15px 12px;font-family:inherit;font-size:18px;font-weight:900;cursor:pointer;text-align:left;transition:transform .12s,background .12s;box-shadow:0 4px 0 #BFDBFE;line-height:1.35;}
+.opt-b:hover{background:#EFF6FF;transform:translateY(-2px);}
+.opt-b:active{transform:translateY(2px);}
+.opt-b.tf-o{text-align:center;font-size:24px;border-color:#4ADE80;background:#F0FDF4;color:#15803D;box-shadow:0 4px 0 #86EFAC;}
+.opt-b.tf-x{text-align:center;font-size:24px;border-color:#F87171;background:#FEF2F2;color:#B91C1C;box-shadow:0 4px 0 #FCA5A5;}
+.fb-box{margin-top:12px;padding:12px 14px;border-radius:14px;font-size:16px;font-weight:900;line-height:1.45;}
+.fb-box.ok{background:#DCFCE7;border:3px solid #22C55E;color:#14532D;}
+.fb-box.no{background:#FEE2E2;border:3px solid #EF4444;color:#7F1D1D;}
+
+/* 彈窗與儀表板 */
+.mbg{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(15,23,42,.66);z-index:70;display:flex;align-items:center;justify-content:center;padding:12px;}
+.modal{background:#FFF;border:4px solid #3B82F6;border-radius:22px;width:100%;max-width:980px;max-height:90vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.35);}
+.m-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;background:#EFF6FF;border-bottom:2px solid #BFDBFE;}
+.m-bd{padding:14px 16px;overflow-y:auto;flex:1;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{padding:8px 8px;border-bottom:1px solid #E2E8F0;text-align:left;vertical-align:top;}
+th{background:#F1F5F9;color:#1E3A8A;font-weight:900;position:sticky;top:0;}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:rgba(15,23,42,.92);color:#FEF08A;padding:10px 20px;border-radius:999px;font-size:15px;font-weight:900;z-index:90;box-shadow:0 8px 20px rgba(0,0,0,.3);}
+.conf{position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:60;}
+
+@media(max-width:900px){
+  .r-grid,.lobby-g,.battle-g,.opt-g,.hp-g,.stage5{grid-template-columns:1fr;}
+  .q-txt{font-size:17px;}
+  .opt-b{font-size:16px;padding:12px 10px;}
+  .fdmg .fm{font-size:26px;}
+  .r-hd,.r-row{grid-template-columns:48px 1fr 122px 86px;font-size:15px;}
+  .r-acc{display:none;}
+  .r-nm-c{font-size:17px;}
+  .r-sc{font-size:18px;}
+  .spot-nm{font-size:30px;}
+  .cer-title{font-size:24px;}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="tb-t">⛰️📚 書本山怪獸大討伐（108題・頒獎升級版）</div>
+  <div class="tb-a">
+    <span id="conn-b" class="badge" onclick="openCfgModal()" title="點擊設定 Firebase 雲端連線">🟡 連線中</span>
+    <button class="btn b-gray b-sm hidden" id="btn-fs" onclick="toggleFS()">⛶ 全螢幕</button>
+    <button class="btn b-gray b-sm" id="btn-mute" onclick="toggleMute()">🔊 音效</button>
+    <button class="btn b-orange b-sm" onclick="manualSync()">🔄 重新同步</button>
+    <button class="btn b-red b-sm hidden" id="btn-end-game" onclick="askEndGame()">🏆 結束戰鬥並開始頒獎</button>
+    <button class="btn b-purple b-sm hidden" id="btn-dash" onclick="openDash()">📋 學生作答內容</button>
+    <button class="btn b-gray b-sm" onclick="openCfgModal()">⚙️ 雲端設定</button>
+    <button class="btn b-red b-sm" onclick="goHome()">🏠 首頁</button>
+  </div>
+</div>
+
+<canvas id="conf-cv" class="conf hidden"></canvas>
+<div id="toast" class="toast hidden"></div>
+
+<!-- 1. 首頁 -->
+<div id="v-home" class="wrap">
+  <div class="home card">
+    <div class="pill">國小社會科・108 題完整去重精熟版</div>
+    <h1 style="font-size:32px;font-weight:900;color:#1E3A8A;margin:10px 0 6px;">⛰️ 書本山怪獸大討伐 ✈️</h1>
+    <p style="font-size:15px;font-weight:700;color:#475569;line-height:1.6;">
+      全班化身紙飛機小隊共同擊倒書本山！答對 <b>-100 血量</b>、答錯怪獸補回 <b>+50 血量</b>並自動重練。<br>
+      戰鬥中隱藏排名保持神祕感，打倒怪獸後由<b>第 5 名開始依序盛大頒獎</b>！
+    </p>
+    <div class="r-grid">
+      <div class="role-card" onclick="openLobby()">
+        <div style="font-size:46px;">👩‍🏫</div>
+        <h2 style="color:#1E3A8A;margin:6px 0;">我是老師（開房投影）</h2>
+        <p style="font-size:14px;color:#475569;font-weight:700;">建立 4 碼房號與 QR Code、支援全螢幕投影、控場頒獎典禮與匯出 CSV</p>
+        <div style="margin-top:12px;"><span class="btn b-blue">🚀 建立討伐房間</span></div>
+      </div>
+      <div class="role-card stu-c" onclick="showJoin()">
+        <div style="font-size:46px;">🎒</div>
+        <h2 style="color:#15803D;margin:6px 0;">我是學生（加入作答）</h2>
+        <p style="font-size:14px;color:#475569;font-weight:700;">輸入房號、自己的座號與姓名，發射彩色紙飛機擊倒書本山！</p>
+        <div style="margin-top:12px;"><span class="btn b-green">✈️ 進入操場教室</span></div>
+      </div>
+    </div>
+    <div id="home-mode-tip" style="margin-top:14px;font-size:13px;font-weight:800;color:#64748B;"></div>
+  </div>
+</div>
+
+<!-- 2. 學生加入頁 -->
+<div id="v-join" class="wrap hidden">
+  <div class="home card" style="max-width:460px;">
+    <h2 style="color:#1E3A8A;margin-bottom:6px;">🎒 加入教室打書本山怪獸</h2>
+    <div class="pill" style="margin:4px 0 12px;font-size:12px;">請填寫自己班上的真實座號與姓名</div>
+    <div class="field"><label>4 碼數字房號</label><input type="text" id="in-room" maxlength="6" inputmode="numeric" placeholder="例如：4826"></div>
+    <div style="display:grid;grid-template-columns:120px 1fr;gap:8px;">
+      <div class="field"><label>你的座號</label><input type="text" id="in-seat" maxlength="2" inputmode="numeric" placeholder="1~99"></div>
+      <div class="field"><label>你的姓名</label><input type="text" id="in-name" maxlength="10" placeholder="例如：陳小美"></div>
+    </div>
+    <button class="btn b-green" style="width:100%;font-size:18px;padding:13px;" id="btn-join" onclick="stuJoin()">🚀 進入操場教室</button>
+    <div id="join-msg" style="margin-top:8px;color:#DC2626;font-weight:800;font-size:14px;"></div>
+  </div>
+</div>
+
+<!-- 3. 老師開房大廳 -->
+<div id="v-lobby" class="wrap hidden">
+  <div class="lobby-g">
+    <div class="card">
+      <h2 style="color:#1E3A8A;margin-bottom:4px;">🏫 老師開房大廳</h2>
+      <div class="pill" style="margin:4px 0 10px;font-size:12px;">⚔️ 答對 -100 血量　｜　💚 答錯怪獸補回 +50 血量</div>
+      <div class="field">
+        <label>怪獸總血量（開戰前可切換或自訂並即時同步）</label>
+        <div class="hp-g">
+          <button type="button" class="hp-b" id="hp-300000" onclick="setHpPreset(300000)"><div class="n">300,000</div><div class="s">挑戰場</div></button>
+          <button type="button" class="hp-b sel" id="hp-250000" onclick="setHpPreset(250000)"><div class="n">250,000</div><div class="s">推薦場</div></button>
+          <button type="button" class="hp-b" id="hp-200000" onclick="setHpPreset(200000)"><div class="n">200,000</div><div class="s">快節奏</div></button>
+        </div>
+        <div style="display:flex;gap:6px;margin-top:6px;">
+          <input type="number" id="in-custom-hp" min="500" step="500" placeholder="或自訂血量（測試可輸入 1000）" style="flex:1;">
+          <button type="button" class="btn b-gray b-sm" onclick="applyCustomHp()">套用自訂</button>
+        </div>
+      </div>
+      <div class="field">
+        <label>本場題庫範圍（108 題完整去重）</label>
+        <select id="in-scope">
+          <option value="all">全部 108 題（是非 51 + 選擇 50 + 素養 7）</option>
+          <option value="tf">只考是非題（51 題）</option>
+          <option value="mc_lit">選擇題＋素養題（57 題）</option>
+          <option value="rand50">隨機精選 50 題</option>
+          <option value="rand30">隨機精選 30 題</option>
+        </select>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+        <button class="btn b-green" style="flex:1;font-size:20px;padding:14px;" onclick="startGame()">⚔️ 開始討伐書本山！</button>
+        <button class="btn b-orange" onclick="addBots()">🤖 加入模擬學生 (+5)</button>
+        <button class="btn b-gray b-sm" onclick="clearBots()">🗑️ 清除模擬</button>
+      </div>
+    </div>
+
+    <div class="card" style="text-align:center;">
+      <div style="font-size:15px;font-weight:900;color:#475569;">學生掃描 QR Code 或輸入房號加入</div>
+      <div style="font-size:48px;font-weight:900;color:#DC2626;letter-spacing:6px;margin:4px 0;" id="l-code">----</div>
+      <div id="l-qr" class="qr-holder"></div>
+      <div id="l-url" style="font-size:12px;color:#475569;word-break:break-all;margin:6px 0;"></div>
+      <button class="btn b-blue b-sm" onclick="copyUrl()">📋 複製學生加入連結</button>
+      <div style="margin-top:14px;padding-top:10px;border-top:2px dashed #CBD5E1;text-align:left;">
+        <div style="font-size:15px;font-weight:900;color:#1E3A8A;margin-bottom:6px;">已入座學生（依座號排列）：<b id="l-cnt" style="color:#DC2626;">0</b> / 28 人</div>
+        <div id="l-chips" class="chips"><span style="color:#94A3B8;font-size:13px;">尚無學生加入…</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. 共同操場戰場（老師投影 / 學生作答） -->
+<div id="v-battle" class="wrap hidden">
+  <div id="b-layout" class="battle-g">
+    <div>
+      <div id="arena-box" class="arena">
+        <div class="hp-hud">
+          <div class="hp-top">
+            <span>⛰️📚 書本山大魔王</span>
+            <span id="hp-pct">100%</span>
+          </div>
+          <div class="hp-bar">
+            <div id="hp-fill" class="hp-fill"></div>
+            <div id="hp-txt" class="hp-txt">250,000 / 250,000</div>
+          </div>
+        </div>
+        <div id="fdmg-l" class="fdmg-layer"></div>
+        <svg id="arena-svg" class="arena-svg" viewBox="0 0 900 500" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#E0F2FE"/></linearGradient>
+            <linearGradient id="grassG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#86EFAC"/><stop offset="100%" stop-color="#22C55E"/></linearGradient>
+          </defs>
+          <rect x="0" y="0" width="900" height="275" fill="url(#skyG)"/>
+          <circle cx="815" cy="58" r="34" fill="#FDE047" opacity=".95"/>
+          <g fill="#FFFFFF" opacity=".9">
+            <ellipse cx="130" cy="64" rx="46" ry="20"/><ellipse cx="164" cy="58" rx="34" ry="18"/>
+            <ellipse cx="660" cy="76" rx="50" ry="20"/><ellipse cx="698" cy="70" rx="32" ry="16"/>
+          </g>
+          <!-- 操場弧形草地與跑道 -->
+          <path d="M0,255 Q450,210 900,255 L900,500 L0,500 Z" fill="url(#grassG)"/>
+          <ellipse cx="450" cy="395" rx="430" ry="125" fill="none" stroke="#FDE68A" stroke-width="10" opacity=".45"/>
+
+          <!-- 補血與受擊光環 -->
+          <circle id="boss-aura" cx="450" cy="175" r="118" fill="none" stroke="#10B981" stroke-width="12" opacity="0"/>
+
+          <!-- 4 本環繞飛舞小課本（75%/50%/25%/0% 崩落） -->
+          <g id="orb-0" class="orb"><rect x="242" y="96" width="38" height="28" rx="5" fill="#F97316" stroke="#1E293B" stroke-width="2.5"/><line x1="250" y1="96" x2="250" y2="124" stroke="#FFF" stroke-width="2"/></g>
+          <g id="orb-1" class="orb"><rect x="620" y="92" width="38" height="28" rx="5" fill="#06B6D4" stroke="#1E293B" stroke-width="2.5"/><line x1="628" y1="92" x2="628" y2="120" stroke="#FFF" stroke-width="2"/></g>
+          <g id="orb-2" class="orb"><rect x="218" y="176" width="36" height="26" rx="5" fill="#EC4899" stroke="#1E293B" stroke-width="2.5"/><line x1="226" y1="176" x2="226" y2="202" stroke="#FFF" stroke-width="2"/></g>
+          <g id="orb-3" class="orb"><rect x="646" y="174" width="36" height="26" rx="5" fill="#8B5CF6" stroke="#1E293B" stroke-width="2.5"/><line x1="654" y1="174" x2="654" y2="200" stroke="#FFF" stroke-width="2"/></g>
+
+          <!-- 書本山大魔王主體 -->
+          <g id="boss-m">
+            <ellipse cx="450" cy="264" rx="145" ry="18" fill="rgba(15,23,42,.22)"/>
+            <!-- 底層厚課本 -->
+            <rect x="315" y="218" width="270" height="42" rx="10" fill="#1D4ED8" stroke="#0F172A" stroke-width="3.5"/>
+            <rect x="328" y="226" width="244" height="26" rx="5" fill="#EFF6FF"/>
+            <text x="450" y="244" text-anchor="middle" font-size="14" font-weight="900" fill="#1E3A8A">社 會 大 百 科</text>
+            <!-- 中層兩本課本 -->
+            <rect x="336" y="180" width="228" height="40" rx="10" fill="#059669" stroke="#0F172A" stroke-width="3.5"/>
+            <rect x="348" y="188" width="204" height="24" rx="5" fill="#ECFDF5"/>
+            <text x="450" y="205" text-anchor="middle" font-size="13" font-weight="900" fill="#065F46">國語・數學・自然厚課本</text>
+            <!-- 山腰斜插大鉛筆與木頭尺 -->
+            <g transform="rotate(-24 340 200)">
+              <rect x="275" y="178" width="95" height="16" rx="3" fill="#FACC15" stroke="#0F172A" stroke-width="2.5"/>
+              <polygon points="275,178 256,186 275,194" fill="#FDE68A" stroke="#0F172A" stroke-width="2.5"/>
+              <polygon points="262,183 256,186 262,189" fill="#1E293B"/>
+            </g>
+            <g transform="rotate(24 560 198)">
+              <rect x="530" y="176" width="96" height="18" rx="3" fill="#D97706" stroke="#0F172A" stroke-width="2.5"/>
+              <line x1="544" y1="176" x2="544" y2="184" stroke="#FEF3C7" stroke-width="2"/>
+              <line x1="560" y1="176" x2="560" y2="186" stroke="#FEF3C7" stroke-width="2"/>
+              <line x1="576" y1="176" x2="576" y2="184" stroke="#FEF3C7" stroke-width="2"/>
+              <line x1="592" y1="176" x2="592" y2="186" stroke="#FEF3C7" stroke-width="2"/>
+            </g>
+            <!-- 山頂主魔王書本 -->
+            <rect x="372" y="92" width="156" height="92" rx="16" fill="#EF4444" stroke="#0F172A" stroke-width="4"/>
+            <rect x="384" y="102" width="132" height="72" rx="10" fill="#FEF2F2"/>
+            <!-- 皇冠 -->
+            <polygon points="416,92 426,64 442,80 450,58 458,80 474,64 484,92" fill="#FACC15" stroke="#92400E" stroke-width="3"/>
+            <circle cx="450" cy="56" r="5" fill="#EF4444"/>
+            <!-- 魔王雙手 -->
+            <path d="M372,140 Q342,130 338,154" fill="none" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+            <path d="M528,140 Q558,130 562,154" fill="none" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+            <!-- 魔王動態表情層 -->
+            <g id="boss-face"></g>
+          </g>
+
+          <!-- 28 個草地座位層 -->
+          <g id="seats-l"></g>
+          <!-- 紙飛機飛行特效層 -->
+          <g id="fx-l"></g>
+        </svg>
+      </div>
+
+      <!-- 學生作答區 -->
+      <div id="stu-area" class="hidden">
+        <div class="stu-hud">
+          <span id="stu-info" style="color:#1E3A8A;">🎒 學生</span>
+          <span style="color:#15803D;">對 <b id="stu-ok">0</b></span>
+          <span style="color:#B91C1C;">錯 <b id="stu-no">0</b></span>
+          <span style="color:#B45309;">分數 <b id="stu-sc">0</b></span>
+          <span style="color:#475569;">精熟 <b id="stu-pg">0/108</b></span>
+          <span class="pill" style="font-size:11px;padding:2px 8px;">🔒 排名將於結束後揭曉</span>
+        </div>
+        <div class="q-card">
+          <div class="q-meta">
+            <span id="q-tag" class="q-tag">等待開戰</span>
+            <span id="q-num" style="color:#64748B;">--</span>
+          </div>
+          <div id="q-txt" class="q-txt">⏳ 已加入操場！等待老師按下「開始討伐」後就會出現題目！</div>
+          <div id="opt-g" class="opt-g"></div>
+          <div id="fb" class="fb-box hidden"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 教師端右側控制與神秘排行榜（戰鬥中絕不劇透個人排名） -->
+    <div id="t-side" class="card hidden">
+      <div style="text-align:center;margin-bottom:8px;padding-bottom:8px;border-bottom:2px dashed #CBD5E1;">
+        <div style="font-size:13px;color:#475569;font-weight:800;">房號：<b style="font-size:24px;color:#DC2626;letter-spacing:3px;" id="s-code">----</b></div>
+        <div id="s-qr" class="qr-holder"></div>
+        <div style="display:flex;gap:4px;justify-content:center;flex-wrap:wrap;">
+          <button class="btn b-blue b-sm" onclick="copyUrl()">複製連結</button>
+          <button class="btn b-purple b-sm" onclick="openDash()">📋 作答內容</button>
+          <button class="btn b-orange b-sm" onclick="addBots()">+5模擬</button>
+          <button class="btn b-teal b-sm" id="btn-bot-auto" onclick="toggleBotAuto()">▶️ 自動模擬</button>
+          <button class="btn b-gray b-sm" onclick="clearBots()">🗑️ 清除</button>
+        </div>
+      </div>
+      <div class="mys-box">
+        <div style="font-size:17px;font-weight:900;color:#FDE047;">🔒 神秘排行榜保密中</div>
+        <div style="font-size:12px;color:#E0E7FF;margin-top:2px;">擊倒書本山後盛大揭曉前五名！</div>
+        <div class="mys-stat">
+          <div class="mys-c"><div class="v" id="mys-hits">0</div><div class="k">全班齊射</div></div>
+          <div class="mys-c"><div class="v" id="mys-ok">0</div><div class="k">總答對題</div></div>
+          <div class="mys-c"><div class="v" id="mys-acc">0%</div><div class="k">全班答對率</div></div>
+        </div>
+      </div>
+      <div style="font-weight:900;font-size:14px;color:#1E3A8A;margin-bottom:5px;">✈️ 最新紙飛機動態（不透露排名）</div>
+      <div id="t-feed" class="feed-list"><div style="color:#94A3B8;font-size:13px;text-align:center;padding:12px;">等待學生發射紙飛機…</div></div>
+      <div style="margin-top:8px;font-size:13px;color:#64748B;text-align:center;">已參與：<b id="s-pcnt">0</b> / 28 人</div>
+    </div>
+  </div>
+</div>
+
+<!-- 5. 頒獎典禮與加大美化完整排行榜 -->
+<div id="v-vic" class="wrap hidden">
+  <div id="cer-stage-box" class="cer-wrap">
+    <div class="cer-title">🏆 書本山大討伐・榮耀頒獎典禮 🏆</div>
+    <div id="cer-sub" style="font-size:16px;color:#E0E7FF;font-weight:700;">全班齊心協力擊退書本山怪獸！由第 5 名開始依序揭曉！</div>
+    <div id="spot-area"></div>
+    <div id="stage5" class="stage5"></div>
+    <div id="cer-t-ctrl" class="hidden" style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;">
+      <button class="btn btn-rev" id="btn-rev-next" onclick="revealNext()">🥁 揭曉第 5 名！</button>
+      <button class="btn b-teal" id="btn-rev-auto" onclick="toggleAutoRev()">▶ 自動依序揭曉</button>
+      <button class="btn b-purple" id="btn-rev-all" onclick="revealAll()">⚡ 一次揭曉全部</button>
+    </div>
+    <div id="cer-done-ctrl" class="hidden" style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+      <button class="btn b-blue" style="font-size:19px;padding:12px 24px;" onclick="showFullRank()">📊 查看完整放大排行榜</button>
+      <button class="btn b-teal" id="btn-cer-replay" style="font-size:17px;" onclick="replayCeremony()">↺ 重播頒獎典禮</button>
+      <button class="btn b-purple" id="btn-cer-dash" style="font-size:17px;" onclick="openDash()">📋 學生作答內容 &amp; 下載 CSV</button>
+      <button class="btn b-orange" id="btn-again" style="font-size:17px;" onclick="openLobby()">🔄 再來一局</button>
+    </div>
+  </div>
+
+  <div id="full-rk-box" class="rk-panel hidden" style="max-width:1160px;margin:10px auto;">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;">
+      <h2 style="font-size:28px;font-weight:900;color:#1E3A8A;">🏆 全班榮耀完整排行榜</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;">
+        <button class="btn b-gray" id="btn-all-rk" onclick="toggleAllRk()">展開全班 28 人</button>
+        <button class="btn b-teal" onclick="backToCeremony()">🎭 回到頒獎舞台</button>
+        <button class="btn b-green" id="btn-rk-csv1" onclick="dlAccCSV()">📥 下載答對率 CSV</button>
+        <button class="btn b-blue" id="btn-rk-csv2" onclick="dlAnsCSV()">📥 下載作答明細 CSV</button>
+      </div>
+    </div>
+    <div class="r-hd"><span>名次</span><span>座號 姓名</span><span style="text-align:center;">對 / 錯</span><span class="r-acc">答對率</span><span style="text-align:right;">分數</span></div>
+    <div id="full-rk-list"></div>
+  </div>
+</div>
+
+<!-- 6. 教師作答檢視儀表板彈窗 -->
+<div id="dash-m" class="mbg hidden">
+  <div class="modal">
+    <div class="m-hd">
+      <div style="font-size:18px;font-weight:900;color:#1E3A8A;">📋 學生作答內容與診斷分析</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;">
+        <button class="btn b-green b-sm" onclick="dlAccCSV()">📥 下載答對率 CSV</button>
+        <button class="btn b-blue b-sm" onclick="dlAnsCSV()">📥 下載逐題明細 CSV</button>
+        <button class="btn b-red b-sm" onclick="closeModal('dash-m')">✖ 關閉</button>
+      </div>
+    </div>
+    <div style="padding:10px 16px;background:#F8FAFC;border-bottom:2px solid #E2E8F0;display:flex;flex-wrap:wrap;gap:6px;">
+      <button id="tb-sum" class="btn b-blue b-sm" onclick="swTab('sum')">全班答對率總覽（依座號）</button>
+      <button id="tb-log" class="btn b-gray b-sm" onclick="swTab('log')">逐題作答明細</button>
+      <button id="tb-wr" class="btn b-gray b-sm" onclick="swTab('wr')">常錯題 Top 10</button>
+    </div>
+    <div class="m-bd">
+      <div id="d-sum"></div>
+      <div id="d-log" class="hidden">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <select id="f-stu" onchange="renderLog()" style="padding:6px 10px;border:2px solid #CBD5E1;border-radius:10px;font-weight:800;"><option value="">全部學生</option></select>
+          <select id="f-res" onchange="renderLog()" style="padding:6px 10px;border:2px solid #CBD5E1;border-radius:10px;font-weight:800;">
+            <option value="all">全部作答</option>
+            <option value="no">只看答錯</option>
+            <option value="ok">只看答對</option>
+          </select>
+        </div>
+        <div id="d-log-t"></div>
+      </div>
+      <div id="d-wr" class="hidden"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 7. 自訂確認彈窗（不使用 confirm()） -->
+<div id="confirm-m" class="mbg hidden">
+  <div class="modal" style="max-width:440px;">
+    <div class="m-hd"><div style="font-size:18px;font-weight:900;color:#B91C1C;">🏆 確認結束戰鬥並頒獎</div></div>
+    <div class="m-bd" style="text-align:center;">
+      <p style="font-size:16px;font-weight:800;color:#334155;margin-bottom:16px;">確定要現在結束討伐，立刻進入「前五名榮耀頒獎典禮」嗎？</p>
+      <div style="display:flex;gap:10px;justify-content:center;">
+        <button class="btn b-gray" onclick="closeModal('confirm-m')">再打一下</button>
+        <button class="btn b-red" onclick="confirmEndGame()">🏆 立即進入頒獎！</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 8. 雲端設定彈窗（Firebase Config 或單機展示模式） -->
+<div id="cfg-m" class="mbg hidden">
+  <div class="modal" style="max-width:580px;">
+    <div class="m-hd">
+      <div style="font-size:18px;font-weight:900;color:#1E3A8A;">⚙️ Firebase 雲端同步設定（boss-6537d）</div>
+      <button class="btn b-red b-sm" onclick="closeModal('cfg-m')">✖ 關閉</button>
+    </div>
+    <div class="m-bd">
+      <p style="font-size:13px;font-weight:800;color:#475569;margin-bottom:10px;line-height:1.5;">
+        本檔案已內建您的 <code>boss-6537d</code> 連線設定，一般情況直接打開即可同步！<br>
+        （如需切換其他 Firebase 專案，可貼上新的 <code>firebaseConfig</code> 覆蓋並存至本機瀏覽器。）
+      </p>
+      <div class="field">
+        <label>貼上整段 firebaseConfig（自動解析 apiKey / projectId / appId 等欄位）</label>
+        <textarea id="in-fb-raw" rows="6" placeholder='{
+  "apiKey": "AIzaSy...",
+  "authDomain": "boss-6537d.firebaseapp.com",
+  "projectId": "boss-6537d",
+  "storageBucket": "boss-6537d.firebasestorage.app",
+  "messagingSenderId": "289066427347",
+  "appId": "1:289066427347:web:..."
+}'></textarea>
+      </div>
+      <div id="cfg-msg" style="font-size:13px;font-weight:800;color:#DC2626;margin-bottom:8px;"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;">
+        <button class="btn b-gray b-sm" onclick="useDefaultCloud()">🔄 恢復內建 boss-6537d</button>
+        <button class="btn b-green" onclick="saveFbCfg()">💾 儲存並連線雲端</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9. 錯誤提示彈窗 -->
+<div id="err-m" class="mbg hidden">
+  <div class="modal" style="max-width:460px;">
+    <div class="m-hd"><div style="font-size:18px;font-weight:900;color:#B91C1C;">⚠️ 連線或系統提示</div></div>
+    <div class="m-bd" style="text-align:center;">
+      <p id="err-msg" style="font-size:15px;font-weight:800;color:#334155;margin-bottom:14px;line-height:1.5;"></p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
+        <button class="btn b-blue b-sm" onclick="retryConn()">🔄 重新連線</button>
+        <button class="btn b-orange b-sm" onclick="closeModal('err-m');openCfgModal();">⚙️ 檢查雲端設定</button>
+        <button class="btn b-gray b-sm" onclick="closeModal('err-m')">關閉</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Firebase Compat SDK v10.12.5 與 QRCode 程式庫 -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+// =========================================================================
+// 一、Firebase 設定（已直接寫入您的 boss-6537d 專案設定）
+// =========================================================================
+var DEFAULT_FIREBASE_CONFIG = {
+  apiKey: "AIzaSyD8NiWWQrz4348Zx3hbQ581Eq0vwfjvnIU",
+  authDomain: "boss-6537d.firebaseapp.com",
+  databaseURL: "https://boss-6537d-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "boss-6537d",
+  storageBucket: "boss-6537d.firebasestorage.app",
+  messagingSenderId: "289066427347",
+  appId: "1:289066427347:web:be75bbdf4943b085c84526"
+};
+
+// =========================================================================
+// 二、完整 108 題去重題庫（是非 51 題 + 選擇 50 題 + 素養 7 題）
+// 是非題格式: ['tf', '題目', 1(○正確)或0(×錯誤), '解析']
+// 選擇/素養題格式: ['mc'|'lit', '題目', ['選項1','選項2','選項3','選項4'], 正確索引0-3, '解析']
+// =========================================================================
+var Q = [
+  // --- 是非題 51 題 ---
+  ['tf','漢人小孩出生後，家人會幫他命名，但是名字通常沒有什麼特別的意義。',0,'通常代表家人的期待或祝福。'],
+  ['tf','「九層塔」是一種臺菜經常使用的香料。',1,'九層塔是臺菜常見的辛香料。'],
+  ['tf','竹筒飯是融合竹子和炒飯的創新料理。',0,'竹筒飯是原住民族的傳統料理。'],
+  ['tf','在不同的母語中，「早安」的發音不一定相同。',1,'不同母語有不同的問候發音方式。'],
+  ['tf','客家族群在重要節日時，會穿著鮮豔多彩的傳統服飾。',0,'客家族群傳統服飾「藍衫」以樸素實用為主。'],
+  ['tf','文文晚餐想要吃碗粿，他在越南料理店比較容易買到口味純正的碗粿。',0,'碗粿是閩南族群的傳統米食料理。'],
+  ['tf','米漢堡是由西方飲食文化中的漢堡與東方的米食文化接觸後，創造出的新飲食。',1,'米漢堡是中西飲食文化融合創新的例子。'],
+  ['tf','打拋豬肉是一種加入辛香料植物做成的料理。',1,'打拋豬肉常加入香草等辛香料增添風味。'],
+  ['tf','和不同族群的朋友在一起時，最好使用彼此都聽得懂的語言交談比較方便。',1,'使用彼此都聽得懂的語言最方便溝通。'],
+  ['tf','臺灣的原住民族沒有自己的傳統服飾。',0,'臺灣原住民族各族都有自己的傳統服飾。'],
+  ['tf','藉由認識不同族群的命名方式，可以學習尊重別人的姓名。',1,'認識各族群命名文化有助於彼此尊重。'],
+  ['tf','小新非常喜歡一種特別的雞肉沾醬──桔醬，這是閩南族群特有的飲食習慣。',0,'桔醬是客家族群特有的沾醬文化。'],
+  ['tf','百步蛇圖案，對排灣族而言有特殊的意義。',1,'百步蛇圖騰對排灣族具有特殊文化意義。'],
+  ['tf','「藍衫」是客家族群傳統服飾。',1,'藍衫是客家族群具代表性的傳統服飾。'],
+  ['tf','小正習慣說英語，而小凡習慣說國語，因為語言習慣不同，他們無法成為好朋友。',0,'學會尊重彼此差異，依然可以相處融洽。'],
+  ['tf','漢人會在傳統節慶時進行各項習俗活動，例如有些地方政府會在每年中秋節時舉辦國際龍舟錦標賽。',0,'划龍舟是端午節的傳統活動。'],
+  ['tf','面對人生相同的重要階段時，不同族群有不同的生命禮俗。',1,'各族群在出生、成年、結婚、死亡皆有不同禮俗。'],
+  ['tf','許多臺灣原住民族會以小米播種祭當作每年的第一個歲時祭儀。',1,'小米播種祭祈求新的一年農作順利。'],
+  ['tf','某縣市結合在地特產舉辦的文化節活動，吸引許多觀光客；與這個縣市相鄰的其他縣市只要跟著辦一樣的文化節，一定也能吸引一樣多的觀光客。',0,'要了解自己家鄉特色，打造專屬文化節才能真正吸引人。'],
+  ['tf','年夜飯通常會準備紅燒魚、臘肉還有餃子與火鍋等應景的食物。',1,'年夜飯食物象徵年年有餘與團圓吉祥。'],
+  ['tf','耶誕節是慶祝耶穌誕生的節日，各地教會都會舉辦活動。',1,'耶誕節是紀念耶穌誕生的西方宗教節日。'],
+  ['tf','潑水節是一些國家的傳統新年，在每年農曆 3 月舉行。',0,'潑水節是在國曆 4 月中旬舉行。'],
+  ['tf','原住民族的祭典是其族群文化相當重要的部分，不但種類很多，也都各具不同的意義。',1,'各族祭典種類豐富且各具文化意涵。'],
+  ['tf','漢人在婚禮時會有祭拜祖先、拜別父母等儀式。',1,'藉此敬告祖先並感謝父母養育之恩。'],
+  ['tf','奇奇認識了各種不同文化過年、過節的方式之後，覺得最想體驗的是來自東北亞的潑水節活動，不但可以玩水，又可以透過潑水把壞運氣趕走，祈求平安。',0,'潑水節是東南亞（如泰國、緬甸）的傳統新年活動。'],
+  ['tf','位於嘉義縣的阿里山因為山區氣候適合櫻花生長，因此在每年國曆 3 月中旬～4 月中旬時舉辦櫻花季活動。參加這項活動可以幫助我們了解阿里山的景觀特色。',1,'阿里山櫻花季結合了當地的自然景觀特色。'],
+  ['tf','參加國際偶戲節，可以了解布袋戲文化在雲林發展的重要性。',1,'雲林國際偶戲節展現當地深厚的布袋戲文化。'],
+  ['tf','「勇士禮讚」是阿美族豐年祭中非常重要的一項儀式。',0,'「勇士禮讚」是魯凱族傳統婚禮的活動。'],
+  ['tf','魯凱族傳統婚禮中，會由新娘抱起新郎，表示新娘有能力承擔重任。',0,'是由新郎抱起新娘，表示新郎有能力承擔重任。'],
+  ['tf','我們可以從臺灣各族群的傳統祭典、節慶、民俗活動以及生命禮俗，來探究先人的經驗與智慧。',1,'傳統祭典與禮俗承載了先人的生活智慧。'],
+  ['tf','我們周遭有許多人的名字是依照漢人的方式命名的，名字中都有「姓」，所以生活在臺灣，每一個人的名字都有「姓」。',0,'有些原住民族的傳統名字中沒有「姓」。'],
+  ['tf','小卉獨自一人到歐洲旅遊，享用許多當地的美食，沒有水土不服或者是吃不下的問題，是因為每個地區的飲食文化都一樣。',0,'每個地區都有各自不同的飲食文化與特色。'],
+  ['tf','節慶快到了，媽媽用天然材料幫莉莉做了一件衣服，衣服上大量鮮豔色彩和華麗花紋，由此可知莉莉穿的是客家傳統服飾。',0,'客家族群傳統服飾以樸素實用的藍衫為主。'],
+  ['tf','家庭在迎接新生兒時，會透過滿月、收涎、抓週等禮俗，表達心中喜悅與對新生命的重視。',1,'滿月、收涎、抓週皆是迎接新生兒的生命禮俗。'],
+  ['tf','臺灣民眾現在所過的耶誕節，是受到西方文化影響的節日。',1,'耶誕節是由西方文化傳入臺灣的節日。'],
+  ['tf','有些原住民族為了慶祝豐收而舉辦祭典，例如：阿美族為了感恩五穀豐收而舉辦豐年祭。',1,'阿美族豐年祭包含感恩豐收與慶賀新年的意義。'],
+  ['tf','從國家的重要節日，可以了解國家的歷史與發展。',1,'如開國紀念日與國慶日都與國家歷史有關。'],
+  ['tf','客家族群會把米做成炒粄條，原住民族會把米做成竹筒飯，各有不同的風味。',1,'相同米食材在不同族群下呈現各自特色料理。'],
+  ['tf','國慶日是受到外來文化的影響才有的特殊節日。',0,'國慶日與國家歷史發展有關，非受外來文化影響。'],
+  ['tf','每個族群的服裝會因為居住環境或生活需求，而有不同的特色。',1,'居住環境、氣候與勞動需求會影響服裝設計。'],
+  ['tf','漢人小孩的成年禮會有賽跑、傳統歌舞教唱等不同的訓練課程，是為了要培養青少年的責任感與敬老尊賢的美德。',0,'賽跑與歌舞訓練是阿美族的成年禮活動。'],
+  ['tf','漢人在傳統節慶會有許多習俗活動，例如許多人會在端午節時賞月與吃月餅。',0,'賞月與吃月餅是中秋節的習俗。'],
+  ['tf','臺灣有各種不同族群的居民，但並非所有族群都會在農曆新年時吃年夜飯。',1,'不同族群有不同的過年時間與慶祝習俗。'],
+  ['tf','雖然同樣生活在臺灣，但漢人和原住民族的婚禮各有不同方式與特色。',1,'各族群的婚禮都展現獨特的文化之美。'],
+  ['tf','當我們在外面看到穿著服飾和我們不同的人士，我們應該趕緊避開他們，保障自己的人身安全。',0,'可能是不同族群或宗教的特色服飾，應以尊重友善態度面對。'],
+  ['tf','臺灣有許多新住民，其中信仰伊斯蘭教的婦女在外出的時候會穿戴覆蓋頭髮與肩頸的頭巾，這是她們的服飾特色，我們應該以友善的態度面對她們。',1,'應尊重並友善對待不同宗教與文化的服飾。'],
+  ['tf','不同地區的人們喜歡的飲食口味也會有所不同。',1,'各地氣候、物產與文化習慣會造成口味差異。'],
+  ['tf','各地區或國家的人會因為種族、地理環境和宗教等因素，發展出不同的傳統文化。',1,'種族、地理環境與宗教共同形塑多元文化。'],
+  ['tf','在學校或公共場所與人說話時，一定要使用國語，不能使用其他語言。',0,'也可以使用母語或其他彼此聽得懂的語言。'],
+  ['tf','每到農曆 8 月中旬時，來自東南亞的新住民會舉辦潑水節，我們可以藉由參加這項活動了解東南亞的文化。',0,'潑水節是在國曆 4 月中旬舉行。'],
+  ['tf','安安下週要訪問里長，她沒有做工作準備表也沒有事前聯絡，因為這樣可以讓里長措手不及，使訪問進行得更順利。',0,'訪問前應做好工作準備表並提前聯繫對方。'],
+
+  // --- 選擇題 50 題 ---
+  ['mc','下列哪一項不能透過傳統服飾來展現？',['健康與否','文化特色','宗教信仰','所屬族群'],0,'傳統服飾能展現文化、宗教與族群，無法展現健康與否。'],
+  ['mc','仁宇搭高鐵時，發現站內廣播使用不同的語言反覆說明相同的內容，為什麼會這麼做？',['為了讓學習不同語言的人，有練習的機會','為了方便使用不同語言的人都能聽懂內容','為了炫耀廣播人員的多語能力','以上皆是'],1,'多語廣播是為了方便不同母語的旅客聽懂資訊。'],
+  ['mc','我們可以在捷運站的廣播聽到什麼語言？',['國語','客家語','閩南語','以上皆是'],3,'捷運站提供國語、閩南語、客家語等多語廣播。'],
+  ['mc','娃郁說她的名字 Wagi 在泰雅族語中是「太陽」的意思，由此可知什麼事？',['娃郁的出生日期','娃郁出生時的星座','娃郁的爸爸叫什麼名字','娃郁的家人以自然界事物來為她命名'],3,'「太陽」屬於自然界事物，呈現泰雅族命名特色。'],
+  ['mc','「河粉」是從哪一個國家傳入臺灣的美食？',['泰國','澳大利亞','越南','日本'],2,'河粉是來自越南的經典米食料理。'],
+  ['mc','關於不同族群的命名方式，哪一項敘述較不正確？',['漢人與原住民族的姓名排列會不相同','不同族群的姓名表現方式都一樣','漢人可以從母姓或父姓','有些原住民族會將父親的名字放在自己名字後方'],1,'不同族群的姓名排列與意義表現方式並不相同。'],
+  ['mc','關於「奧黛」的特色，下列敘述哪一項錯誤？',['有許多顏色與樣式','有些新住民會穿著過傳統春節','是越南的國服','使用厚重保暖的布料製成'],3,'越南氣候炎熱，奧黛通常使用輕薄透氣的布料製成。'],
+  ['mc','不同族群有不同的飲食文化，請問炒粄條是哪一個族群的特色飲食？',['閩南族群','客家族群','越南新住民','原住民族'],1,'炒粄條是客家族群代表性的米食料理。'],
+  ['mc','有時能夠在生活周遭看見婦女戴著覆蓋頭髮和肩頸的頭巾，這樣的穿著主要和什麼因素有關？',['天氣熱怕晒傷','個性害羞','信仰基督教','信仰伊斯蘭教'],3,'頭巾是信仰伊斯蘭教婦女的傳統宗教服飾特色。'],
+  ['mc','下列哪一項不是文化融合與創新的展現？',['加入排灣族元素的模特兒服裝','使用傳統香料的泰式料理','臭豆腐口味的披薩','創意設計的客家禮服'],1,'使用傳統香料的泰式料理屬於保留原有傳統飲食文化。'],
+  ['mc','下列哪一項不是米製的食物？',['麵條','碗粿','粄條','竹筒飯'],0,'麵條主要原料是小麥麵粉，其餘三項皆以米製成。'],
+  ['mc','下列什麼是語言的功能？',['認識不同的朋友','交談的工具','認識文化的工具','以上皆是'],3,'語言兼具溝通交談、交友與認識文化的功能。'],
+  ['mc','下列哪一項不是臺灣飲食文化的特色？',['保留傳統的小吃文化','可以找到不同文化的飲食','臺灣人普遍不喜歡不同文化的飲食','發展出文化融合的新飲食'],2,'臺灣社會多元，普遍接納並融合各國飲食文化。'],
+  ['mc','有關漢人的命名，下列哪一項敘述不正確？',['同時有姓和名','兄弟姐妹之間的姓都相同','有些帶有家人的祝福','有些會依照長輩的期許來命名'],1,'法律允許子女從父姓或母姓，兄弟姐妹不一定同姓。'],
+  ['mc','臺灣是多元的社會，面對不同文化的人，我們應抱持什麼態度？',['他們的房子好奇怪','他們的食物好臭','尊重他人的文化','批評他人的穿著'],2,'應以尊重、欣賞與包容的態度面對不同文化。'],
+  ['mc','下列關於春節習俗的敘述，哪一項錯誤？',['會到廟裡祈求平安順利','會拜訪親友','會刻意打小孩','會互道恭喜'],2,'春節講求吉祥喜氣與祝福，不會刻意打小孩。'],
+  ['mc','下列哪一個是阿美族的成年禮活動？',['舉行遊行','賞月','賽跑','製作糕點'],2,'阿美族成年禮會透過賽跑等訓練培養責任感。'],
+  ['mc','下列關於開國紀念日的敘述，哪一項錯誤？',['是可以讓我們更加了解國家歷史的節日','時間是每年 10 月 10 日','有國歌領唱活動','會舉行升旗典禮'],1,'開國紀念日是每年 1 月 1 日，10 月 10 日是國慶日。'],
+  ['mc','關於漢人的傳統節慶，哪一項敘述是錯誤的？',['在中秋節吃月餅','在元宵節配戴香包','在端午節吃粽子','在清明節掃墓'],1,'配戴香包是端午節的習俗，元宵節則是賞燈吃元宵。'],
+  ['mc','關於漢人的成年以及傳統上成年時會做的事情，下列哪一項敘述錯誤？',['年滿 20 歲時舉行成年禮','表示青少年轉變成大人','有些地方會鑽七娘媽亭','有些人會到廟裡取下配戴的護身符'],0,'傳統漢人「做十六歲」是在年滿 16 歲時舉行成年禮。'],
+  ['mc','小可在叔叔的婚禮中，看到新娘下車時，有人端了某一種水果給新娘摸，象徵吉利平安。請問這種水果最有可能是什麼？',['芭樂','香蕉','葡萄','蘋果'],3,'蘋果取諧音「平」，象徵平平安安。'],
+  ['mc','關於現代節日的敘述，下列哪一個錯誤？',['有與國家相關的重要節日','有為不同職業制訂的節日','現代的節日不會因不同身分而制訂','有從不同國家文化傳入的節日'],2,'現代節日也會因不同身分制訂，例如父親節、母親節、兒童節。'],
+  ['mc','現代的節日和傳統的節慶有什麼不一樣？',['現代的節日比較重要，傳統的節慶比較不重要','現代的節日會放假，傳統的節慶不放假','現代的節日大多按國曆安排，傳統節慶大多是農曆的日子','現代的節日比較有紀念意義，傳統的節慶比較沒有紀念意義'],2,'現代節日多依國曆安排，傳統節慶多依農曆安排。'],
+  ['mc','下列哪一個節日是結合在地文化特色的地方節慶？',['國慶日','父親節','國際偶戲節','教師節'],2,'雲林國際偶戲節是結合在地布袋戲文化的地方節慶。'],
+  ['mc','在母親節時，小學生如何表達對母親的愛意與感謝較適當？',['購買昂貴禮物','親手製作感謝卡片送給母親','要求媽媽多給零用錢','深夜放鞭炮慶祝'],1,'親手製作感謝卡片誠意滿滿又適合小學生。'],
+  ['mc','漢人的傳統節慶中，哪一個節慶會在正中午立蛋？',['中秋節','清明節','端午節','元宵節'],2,'端午節正中午有「立蛋」的趣味習俗。'],
+  ['mc','關於阿美族的豐年祭，下列敘述哪一項正確？',['在小米收穫之前，為了祈求豐收而舉辦的儀式','常見的儀式有豐年舞等','沒有特定的活動主祭，由各家自行舉辦','舉辦時間在每年國曆 12 月到隔年 1 月'],1,'阿美族豐年祭在夏季舉行，常見豐年舞等團體儀式。'],
+  ['mc','插艾草、大掃除、貼春聯、吃潤餅、辦燈會，以上習俗中，有幾個是元宵節時常有的節慶活動？',['1 個','2 個','3 個','4 個'],0,'只有「辦燈會」是元宵節的活動（共 1 個）。'],
+  ['mc','下列哪一項不屬於人生的重要階段，也沒有相關的生命禮俗？',['出生','成年','上學','死亡'],2,'傳統生命禮俗對應出生、成年、結婚與死亡四大階段。'],
+  ['mc','晴晴家昨天去參加表姐的婚禮，婚禮中表姐穿著傳統服飾站在秋千上，晴晴的爸媽看到表姐愈盪愈高，不但拍手還跟著歡呼了起來。請問晴晴家可能屬於哪個族群？',['布農族','泰雅族','鄒族','魯凱族'],3,'新娘盪秋千是魯凱族傳統婚禮的經典儀式。'],
+  ['mc','安安邀請小育一起參加媽媽故鄉的潑水節活動，由此可以推測安安的媽媽可能是來自哪裡？',['日本','荷蘭','法國','緬甸'],3,'緬甸等東南亞國家會在國曆 4 月中旬慶祝潑水節。'],
+  ['mc','不同的族群習慣使用的語言可能會不相同，下面哪一項較不是學習不同語言的目的？',['認識不同的文化','能夠多認識一些朋友','可以跟別人炫耀','和不同族群的人交談時，較方便溝通'],2,'學習語言是為了溝通與了解文化，並非為了炫耀。'],
+  ['mc','A 天然的材料、B 複雜的刺繡、C 鮮豔的色彩、D 樸素的裝飾。上面哪些是原住民族傳統服飾的特色？',['ACD','ABC','ABD','BCD'],1,'原住民族傳統服飾多採天然材料、鮮豔色彩與複雜刺繡（ABC）。'],
+  ['mc','現代服飾除了展現潮流，也會融合傳統的文化元素，下列哪些範例可以說明這個現象呢？A 原住民族在成年禮時穿著傳統服飾參與各項活動、B 客家族群穿著重新設計過的創意藍衫參與婚禮、C 新穎的時裝會融合原住民族的傳統圖騰元素：',['AB','BC','AC','ABC'],1,'B 與 C 展現了傳統文化與現代服飾的融合創新。'],
+  ['mc','關於不同族群的飲食文化，下列敘述哪一項錯誤？',['竹筒飯是原住民族的特色食物','炒粄條是西方國家傳進臺灣的食物','在臺灣可以吃到越南的河粉','有些地方會以味道強烈的辛香料入菜'],1,'炒粄條是臺灣客家族群的傳統米食料理。'],
+  ['mc','下列哪一項是在臺灣日常生活中比較不常聽到的語言？',['國語','印度語','閩南語','客家語'],1,'國語、閩南語與客家語皆是臺灣日常生活常見語言。'],
+  ['mc','閩南族群的碗粿主要是使用什麼食材做成的？',['米','鴨肉','麵粉','生菜'],0,'碗粿是用米漿蒸製而成的閩南傳統小吃。'],
+  ['mc','為了感謝老師們的辛勞與付出，因此政府將每年的 9 月 28 日制訂為什麼節日？',['耶誕節','父親節','兒童節','教師節'],3,'每年國曆 9 月 28 日為教師節。'],
+  ['mc','下面哪一個是文化融合跟創新的料理？',['壽司','米漢堡','竹筒飯','乾粄條'],1,'米漢堡結合西方漢堡與東方米食文化。'],
+  ['mc','漢人在過年期間會進行的活動與習俗不包括下列哪一項？',['拜訪親戚朋友','除夕吃年夜飯','1 月 1 日吃月餅','發壓歲錢'],2,'吃月餅是中秋節的習俗，不是過年習俗。'],
+  ['mc','漢人的婚禮中會有拜別父母的儀式，目的是什麼？',['感謝父母養育之恩','象徵愛情堅定','介紹新娘給親友','能夠吉利平安'],0,'拜別父母是為了感謝父母長久以來的養育之恩。'],
+  ['mc','下列哪一項食物的主要食材與其他三個不同？',['炒粄條','炒麵','越南河粉','碗粿'],1,'炒麵使用小麥麵粉，其餘三項皆為米製食品。'],
+  ['mc','下列哪一項不屬於漢人傳統的節慶？',['元宵節','豐年祭','中秋節','清明節'],1,'豐年祭是阿美族等原住民族的重要傳統祭典。'],
+  ['mc','下列什麼是我們日常生活中時常可以聽到的語言？',['國語','印度語','西班牙語','以上皆是'],0,'國語是臺灣日常生活中最常聽到的語言之一。'],
+  ['mc','下列對於母語的敘述，何者較正確？',['所有臺灣人的母語都是國語','所有原住民族的母語都是太魯閣語','客家人的母語通常是客家語','我們不需要重視母語'],2,'臺灣各族群各有母語，客家人通常使用客家語。'],
+  ['mc','新年是一年新的開始，下列關於新年的敘述哪一項錯誤？',['農曆 1 月 1 日是農曆新年的開始，許多人會到寺廟祈福','每個族群的新年時間都差不多，習俗也都相同','許多人會在除夕時團聚圍爐、發壓歲錢','豐年祭是阿美族的新年，族人會在儀式中跳豐年舞'],1,'不同族群的新年時間與慶祝習俗各有不同。'],
+  ['mc','下列哪一項不是臺灣飲食文化的特色？',['勇於接受外來的飲食文化，同時保留原有的飲食特色','不可能找到不同地區或族群的飲食','臺灣的人會將傳統的臭豆腐與外國的披薩結合，創造出新口味的披薩','臺灣的飲食文化會融合各種不同的文化特色'],1,'臺灣飲食文化多元，很容易找到各地區與不同族群的美食。'],
+  ['mc','漢人的傳統節慶有不同的傳說、典故或習俗，哪一項是漢人在端午節時掛艾草和配戴香包的主要原因？',['嚇走年獸','祭拜祖先','祈求身體健康','招財'],2,'端午節掛艾草與戴香包有驅邪避疫、祈求身體健康的用意。'],
+  ['mc','客家族群常穿著的藍衫，有什麼樣特色呢？',['鮮豔亮麗的色彩','為了方便勞動使用耐穿的布料','使用天然材料編織特殊的圖案','族長的衣服會繡上特殊圖案'],1,'客家藍衫樸素耐磨、耐髒，方便務農勞動。'],
+  ['mc','小瑞的弟弟滿一歲了，媽媽為他報名新北市蘆洲古宅的「抓週」活動，這是一項和人生哪個階段有關的禮俗？',['出生','成年','結婚','死亡'],0,'抓週是寶寶滿一歲時舉行的出生禮俗。'],
+
+  // --- 素養養成題 7 題 ---
+  ['lit','欣欣在每年國曆的 1 月 1 日都會與家人早起到總統府前廣場參加升旗典禮，在莊嚴的國歌聲中感受國家的歷史。請問這天是什麼節日？',['潑水節','春節','開國紀念日','國慶日'],2,'每年國曆 1 月 1 日為開國紀念日（元旦）。'],
+  ['lit','在多年愛情長跑後，吉慶終於要和女朋友結婚了。他決定依照長輩的要求，用漢人的傳統習俗來舉辦婚禮。請問下列哪一項是這場婚禮中不會進行的儀式？',['拜別父母','盪秋千','敬茶','祭拜祖先'],1,'「盪秋千」是魯凱族傳統婚禮儀式，不是漢人婚禮儀式。'],
+  ['lit','冠偉和麗娟在不同的地區長大，冠偉喜歡吃添加很多香料，口味較辣的食物；麗娟喜歡吃經過醃漬，口感偏鹹的食物。請問兩人口味有差異的原因最可能是什麼呢？',['工作不同','年齡不同','飲食文化不同','食材不同'],2,'不同成長地區發展出不同的飲食文化與口味偏好。'],
+  ['lit','郁銘一家人趁暑假時到花蓮參加部落體驗之旅，抵達民宿安頓好後，一家人在街道上漫步。郁銘發現當地的居民除了使用國語、客家語以及閩南語之外，還聽到當地的居民使用郁銘不熟悉的語言交談，也到處可以看見使用英語的外國觀光客。下列何種語言比較有可能會是郁銘聽到的不熟悉的語言？',['國語','原住民族語','閩南語','以上皆是'],1,'花蓮部落社區常見當地居民使用原住民族語交談。'],
+  ['lit','各族群的命名方式不同，例如玟庭有位同學的名字叫娃郁・瓦歷斯，她說她的名字是娃郁，加上爸爸的名字瓦歷斯。下列什麼描述是正確的？',['原住民族名字的排列方式與漢人相同','原住民族的名字一定是兩個字','從原住民族的名字中無法知道是誰家的孩子','原住民族命名時不一定有姓'],3,'許多原住民族採己名加父母名或家屋名制度，不一定有「姓」。'],
+  ['lit','小玉的媽媽是新住民，班親會的時候小玉的媽媽做了河粉包子給大家享用，大家都是第一次吃到包河粉的包子，都讚不絕口。請問下列哪一道料理跟河粉包子的文化內涵比較接近呢？',['碗粿','壽司','臭豆腐披薩','竹筒飯'],2,'河粉包子與臭豆腐披薩都是不同飲食文化融合創新的例子。'],
+  ['lit','漢人的傳統節慶來自各種不同的傳說、典故或習俗，小芳家正準備過清明節，下列哪一項不會是小芳家人進行的活動呢？',['在中午時立蛋','回到故鄉掃墓和祭祖','和家人一起緬懷祖先','準備各種食材，一起包潤餅'],0,'正中午立蛋是端午節的習俗，不是清明節活動。']
+];
+
+// =========================================================================
+// 三、全域狀態變數（純 ES5 語法，確保舊款平板 Safari / Chrome 零錯誤）
+// =========================================================================
+var db = null, isLocal = false, bc = null;
+var role = '', code = '', room = null, maxHpSel = 250000, prevStatus = '';
+var players = {}, ansList = [], seenAtk = {}, atkInit = false, unsubs = [];
+var pollT = null, botT = null, botAuto = false, autoRevT = null;
+var muted = false, actx = null, showAll = false, toastT = null;
+var bMode = '', bModeT = null, confT = null, feedItems = [], lastCerStep = -1;
+var myId = '', mySeatNo = '', myName = '', mySeat = 0, myCol = '#3B82F6';
+var qPool = [], qQueue = [], mastered = {}, curIdx = -1, curRetry = false, qLock = false;
+var mySc = 0, myOk = 0, myNo = 0, myStr = 0, myCnt = 0, curTab = 'sum';
+var COLS = ['#EF4444','#F97316','#F59E0B','#10B981','#06B6D4','#3B82F6','#8B5CF6','#EC4899'];
+
+// 單機展示模式資料庫（僅在連線失敗或無 SDK 時備援）
+var localRooms = {};
+
+function $(i){ return document.getElementById(i); }
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function fmt(n){ return String(Math.round(n||0)).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+function fmtStudent(p){
+  if(!p) return '';
+  var sn = (p.seatNo!=null && String(p.seatNo)!=='') ? (String(p.seatNo)+'號 ') : '';
+  return sn + (p.name||'');
+}
+function shuf(a){
+  var r = a.slice(), i, j, t;
+  for(i=r.length-1; i>0; i--){
+    j = Math.floor(Math.random()*(i+1));
+    t = r[i]; r[i] = r[j]; r[j] = t;
+  }
+  return r;
+}
+function showV(id){
+  var vs = ['v-home','v-join','v-lobby','v-battle','v-vic'];
+  for(var i=0; i<vs.length; i++){ $(vs[i]).classList.add('hidden'); }
+  $(id).classList.remove('hidden');
+}
+function closeModal(id){ if($(id)) $(id).classList.add('hidden'); }
+function setBadge(t,c){ $('conn-b').textContent = t; $('conn-b').style.background = c || '#0F172A'; }
+function toast(m){
+  var t = $('toast'); t.textContent = m; t.classList.remove('hidden');
+  if(toastT) clearTimeout(toastT);
+  toastT = setTimeout(function(){ t.classList.add('hidden'); }, 2600);
+}
+function showErr(m){ $('err-msg').textContent = m; $('err-m').classList.remove('hidden'); setBadge('🔴 異常','#B91C1C'); }
+
+// =========================================================================
+// 四、教師端全螢幕（支援原生 Fullscreen API，受限時自動切換劇院滿版）
+// =========================================================================
+function isNativeFS(){ return !!(document.fullscreenElement || document.webkitFullscreenElement || document.msFullscreenElement); }
+function updFSBtn(){
+  var fs = isNativeFS() || document.body.classList.contains('is-fs');
+  var b = $('btn-fs');
+  if(b) b.textContent = fs ? '🗗 退出全螢幕' : '⛶ 全螢幕';
+}
+function toggleFS(){
+  try{
+    if(!isNativeFS() && !document.body.classList.contains('is-fs')){
+      var el = document.documentElement;
+      var p = null;
+      if(el.requestFullscreen) p = el.requestFullscreen();
+      else if(el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+      else if(el.msRequestFullscreen) el.msRequestFullscreen();
+      document.body.classList.add('is-fs');
+      updFSBtn();
+      if(p && typeof p.catch === 'function'){
+        p.catch(function(){ toast('已啟用劇院滿版模式（亦可按 F11 全螢幕）'); });
+      }
+    }else{
+      document.body.classList.remove('is-fs');
+      if(isNativeFS()){
+        if(document.exitFullscreen) document.exitFullscreen();
+        else if(document.webkitExitFullscreen) document.webkitExitFullscreen();
+        else if(document.msExitFullscreen) document.msExitFullscreen();
+      }
+      updFSBtn();
+    }
+  }catch(e){
+    document.body.classList.toggle('is-fs');
+    updFSBtn();
+    toast('已切換劇院滿版模式');
+  }
+}
+function onFsChange(){
+  if(isNativeFS()) document.body.classList.add('is-fs');
+  else document.body.classList.remove('is-fs');
+  updFSBtn();
+}
+document.addEventListener('fullscreenchange', onFsChange);
+document.addEventListener('webkitfullscreenchange', onFsChange);
+document.addEventListener('msfullscreenchange', onFsChange);
+
+// =========================================================================
+// 五、Web Audio API 合成音效（無外部音檔，支援靜音開關）
+// =========================================================================
+function toggleMute(){ muted = !muted; $('btn-mute').textContent = muted ? '🔇 靜音' : '🔊 音效'; }
+function ac(){
+  if(muted) return null;
+  try{
+    if(!actx){
+      var C = window.AudioContext || window.webkitAudioContext;
+      if(C) actx = new C();
+    }
+    if(actx && actx.state === 'suspended') actx.resume();
+    return actx;
+  }catch(e){ return null; }
+}
+function sfxHit(){
+  var c = ac(); if(!c) return;
+  try{
+    var n = c.currentTime, o = c.createOscillator(), g = c.createGain();
+    o.type = 'triangle';
+    o.frequency.setValueAtTime(580, n);
+    o.frequency.exponentialRampToValueAtTime(115, n + 0.16);
+    g.gain.setValueAtTime(0.2, n);
+    g.gain.exponentialRampToValueAtTime(0.001, n + 0.18);
+    o.connect(g); g.connect(c.destination); o.start(n); o.stop(n + 0.19);
+  }catch(e){}
+}
+function sfxHeal(){
+  var c = ac(); if(!c) return;
+  try{
+    var n = c.currentTime, o = c.createOscillator(), g = c.createGain();
+    o.type = 'sawtooth';
+    o.frequency.setValueAtTime(220, n);
+    o.frequency.exponentialRampToValueAtTime(340, n + 0.1);
+    o.frequency.exponentialRampToValueAtTime(180, n + 0.22);
+    g.gain.setValueAtTime(0.12, n);
+    g.gain.exponentialRampToValueAtTime(0.001, n + 0.24);
+    o.connect(g); g.connect(c.destination); o.start(n); o.stop(n + 0.25);
+  }catch(e){}
+}
+function sfxReveal(isFirst){
+  var c = ac(); if(!c) return;
+  var ns = isFirst ? [523,659,784,1046,1318] : [392,523,659,784];
+  for(var i=0; i<ns.length; i++){
+    (function(k, f){
+      try{
+        var n = c.currentTime + k * 0.11, o = c.createOscillator(), g = c.createGain();
+        o.type = isFirst ? 'square' : 'triangle';
+        o.frequency.setValueAtTime(f, n);
+        g.gain.setValueAtTime(isFirst ? 0.12 : 0.16, n);
+        g.gain.exponentialRampToValueAtTime(0.001, n + 0.36);
+        o.connect(g); g.connect(c.destination); o.start(n); o.stop(n + 0.38);
+      }catch(e){}
+    })(i, ns[i]);
+  }
+}
+
+// =========================================================================
+// 六、Firebase 雲端初始化與設定管理
+// =========================================================================
+function loadSavedCfg(){
+  try{
+    var raw = localStorage.getItem('boss_fb_cfg_v2');
+    if(raw) return JSON.parse(raw);
+  }catch(e){}
+  return null;
+}
+function getActiveCfg(){
+  try{
+    if(window.__firebase_config){
+      return (typeof window.__firebase_config === 'string') ? JSON.parse(window.__firebase_config) : window.__firebase_config;
+    }
+  }catch(e){}
+  var saved = loadSavedCfg();
+  if(saved && saved.apiKey) return saved;
+  return DEFAULT_FIREBASE_CONFIG;
+}
+function isValidCfg(cfg){
+  return !!(cfg && cfg.apiKey && cfg.apiKey.indexOf('YOUR_') === -1 && cfg.projectId);
+}
+function initBC(){
+  if(bc) return;
+  try{
+    if(typeof BroadcastChannel !== 'undefined'){
+      bc = new BroadcastChannel('boss_game_local_v2');
+      bc.onmessage = function(ev){
+        if(!isLocal || !ev || !ev.data) return;
+        var d = ev.data;
+        if(d.type === 'sync' && d.code === code){
+          localRooms[code] = d.payload;
+          applyLocalSnapshot(d.attack);
+        }
+      };
+    }
+  }catch(e){}
+}
+function broadcastLocal(attack){
+  if(!isLocal || !code || !localRooms[code]) return;
+  try{
+    localStorage.setItem('boss_local_room_' + code, JSON.stringify(localRooms[code]));
+  }catch(e){}
+  try{
+    if(bc) bc.postMessage({type:'sync', code:code, payload:localRooms[code], attack:attack||null});
+  }catch(e){}
+}
+function initFB(){
+  var cfg = getActiveCfg();
+  if(!isValidCfg(cfg) || typeof firebase === 'undefined'){
+    isLocal = true;
+    db = null;
+    initBC();
+    setBadge('🟡 單機備援模式（點此檢查）','#B45309');
+    if($('home-mode-tip')) $('home-mode-tip').innerHTML = '⚠️ 未偵測到 Firebase 連線元件，目前為<b>單機備援模式</b>；請確認網路暢通後重新整理頁面。';
+    return true;
+  }
+  try{
+    if(!firebase.apps.length) firebase.initializeApp(cfg);
+    db = firebase.firestore();
+    isLocal = false;
+    setBadge('🟢 雲端同步（' + (cfg.projectId||'boss-6537d') + '）','#15803D');
+    if($('home-mode-tip')) $('home-mode-tip').innerHTML = '🟢 已連線 Firebase 雲端專案 <b>' + esc(cfg.projectId) + '</b>，全班平板皆可即時同步！';
+    return true;
+  }catch(e){
+    isLocal = true;
+    db = null;
+    initBC();
+    setBadge('🟡 單機備援模式','#B45309');
+    showErr('Firebase 連線初始化失敗：' + (e && e.message ? e.message : e));
+    return true;
+  }
+}
+function openCfgModal(){
+  $('cfg-msg').textContent = '';
+  var cur = loadSavedCfg();
+  if(cur) $('in-fb-raw').value = JSON.stringify(cur, null, 2);
+  else $('in-fb-raw').value = JSON.stringify(DEFAULT_FIREBASE_CONFIG, null, 2);
+  $('cfg-m').classList.remove('hidden');
+}
+function parseConfigText(txt){
+  var keys = ['apiKey','authDomain','databaseURL','projectId','storageBucket','messagingSenderId','appId'];
+  var out = {}, i, m;
+  try{
+    var parsed = JSON.parse(txt);
+    if(parsed && parsed.apiKey) return parsed;
+  }catch(e){}
+  for(i=0; i<keys.length; i++){
+    var re = new RegExp(keys[i] + '\\s*:\\s*[\'"]([^\'"]+)[\'"]');
+    m = txt.match(re);
+    if(m && m[1]) out[keys[i]] = m[1];
+  }
+  return out;
+}
+function saveFbCfg(){
+  var raw = $('in-fb-raw').value || '';
+  var parsed = parseConfigText(raw);
+  if(!parsed.apiKey || !parsed.projectId){
+    $('cfg-msg').textContent = '無法解析 apiKey 或 projectId，請確認貼上的 firebaseConfig 完整。';
+    return;
+  }
+  try{ localStorage.setItem('boss_fb_cfg_v2', JSON.stringify(parsed)); }catch(e){}
+  closeModal('cfg-m');
+  toast('已儲存雲端設定，正在重新載入連線…');
+  setTimeout(function(){ window.location.reload(); }, 600);
+}
+function useDefaultCloud(){
+  try{ localStorage.removeItem('boss_fb_cfg_v2'); }catch(e){}
+  closeModal('cfg-m');
+  toast('已恢復內建 boss-6537d 設定，重新連線中…');
+  setTimeout(function(){ window.location.reload(); }, 500);
+}
+function retryConn(){ closeModal('err-m'); initFB(); if(code){ attach(code); manualSync(); } }
+
+function clrSubs(){
+  for(var i=0; i<unsubs.length; i++){ try{ unsubs[i](); }catch(e){} }
+  unsubs = [];
+  if(pollT){ clearInterval(pollT); pollT = null; }
+  if(botT){ clearInterval(botT); botT = null; }
+  if(autoRevT){ clearInterval(autoRevT); autoRevT = null; }
+  botAuto = false;
+  if($('btn-bot-auto')) $('btn-bot-auto').textContent = '▶️ 自動模擬';
+  if($('btn-rev-auto')) $('btn-rev-auto').textContent = '▶ 自動依序揭曉';
+}
+function goHome(){
+  clrSubs(); stopConf();
+  role = ''; code = ''; room = null; prevStatus = ''; players = {}; feedItems = []; lastCerStep = -1;
+  $('btn-dash').classList.add('hidden');
+  $('btn-fs').classList.add('hidden');
+  $('btn-end-game').classList.add('hidden');
+  backToCeremony();
+  showV('v-home');
+}
+function genCode(){ return String(1000 + Math.floor(Math.random()*9000)); }
+function joinUrl(){ return window.location.origin + window.location.pathname + '?room=' + code; }
+function renderQR(id, size){
+  var el = $(id); if(!el) return;
+  el.innerHTML = '';
+  try{
+    if(typeof QRCode !== 'undefined'){
+      new QRCode(el, {text:joinUrl(), width:size, height:size, colorDark:'#1E3A8A', colorLight:'#FFFFFF'});
+    }else{
+      el.innerHTML = '<span style="font-size:12px;color:#B91C1C;">請直接複製連結</span>';
+    }
+  }catch(e){
+    el.innerHTML = '<span style="font-size:12px;color:#B91C1C;">請直接複製連結</span>';
+  }
+}
+function copyUrl(){
+  var u = joinUrl();
+  try{
+    var ta = document.createElement('textarea');
+    ta.value = u; document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); document.body.removeChild(ta);
+    toast('已複製學生加入連結！');
+  }catch(e){ toast(u); }
+}
+
+// =========================================================================
+// 七、操場 28 座位、書本山 5 階段表情、紙飛機與飄浮傷害動畫
+// =========================================================================
+function seatPos(idx){
+  var row, col, cnt, y, spanX;
+  if(idx < 10){ row = 0; col = idx; cnt = 10; y = 330; spanX = 740; }
+  else if(idx < 20){ row = 1; col = idx - 10; cnt = 10; y = 398; spanX = 790; }
+  else { row = 2; col = idx - 20; cnt = 8; y = 458; spanX = 680; }
+  var startX = 450 - spanX / 2;
+  var step = cnt > 1 ? (spanX / (cnt - 1)) : 0;
+  var x = Math.round(startX + col * step);
+  var curve = Math.round(Math.sin((col / Math.max(1, cnt - 1)) * Math.PI) * 18);
+  return {x:x, y:y + curve};
+}
+function drawSeats(){
+  var l = $('seats-l'); if(!l) return;
+  var map = {}, ks = Object.keys(players);
+  for(var i=0; i<ks.length; i++){
+    var p = players[ks[i]];
+    if(typeof p.seatIdx === 'number') map[p.seatIdx] = p;
+  }
+  var h = '';
+  for(var s=0; s<28; s++){
+    var pos = seatPos(s), pl = map[s];
+    if(!pl){
+      h += '<ellipse cx="' + pos.x + '" cy="' + (pos.y+6) + '" rx="14" ry="7" fill="#A7F3D0" opacity=".5" stroke="#059669" stroke-width="1.5" stroke-dasharray="3,2"/>';
+    }else{
+      var me = (role === 'student' && pl.id === myId);
+      var c = COLS[(parseInt(pl.seatNo,10) || s) % COLS.length];
+      var lbl = fmtStudent(pl);
+      h += '<g transform="translate(' + pos.x + ',' + pos.y + ')">';
+      if(me){
+        h += '<circle cx="0" cy="-6" r="24" fill="#FDE047" opacity=".7" stroke="#D97706" stroke-width="3"/>';
+        h += '<rect x="-13" y="-44" width="26" height="16" rx="6" fill="#F59E0B"/><text x="0" y="-32" font-size="11" font-weight="900" text-anchor="middle" fill="#FFF">我</text>';
+      }
+      h += '<ellipse cx="0" cy="14" rx="13" ry="4" fill="rgba(0,0,0,.18)"/>';
+      h += '<rect x="-10" y="-4" width="20" height="18" rx="6" fill="' + c + '" stroke="#1E293B" stroke-width="2"/>';
+      h += '<circle cx="0" cy="-14" r="10" fill="#FDE68A" stroke="#1E293B" stroke-width="2"/>';
+      h += '<path d="M-10,-16 Q0,-26 10,-16 Z" fill="' + c + '" stroke="#1E293B" stroke-width="1.5"/>';
+      h += '<rect x="-34" y="12" width="68" height="16" rx="5" fill="' + (me ? '#F59E0B' : 'rgba(255,255,255,.95)') + '" stroke="#1E293B" stroke-width="1.3"/>';
+      h += '<text x="0" y="23.5" font-size="10" font-weight="900" text-anchor="middle" fill="' + (me ? '#FFF' : '#0F172A') + '">' + esc(lbl.slice(0,8)) + '</text>';
+      h += '</g>';
+    }
+  }
+  l.innerHTML = h;
+}
+function drawFace(){
+  var f = $('boss-face'); if(!f) return;
+  var mx = (room && room.maxHp) ? room.maxHp : maxHpSel;
+  var hp = (room && typeof room.hp === 'number') ? room.hp : mx;
+  var pct = mx > 0 ? (hp / mx * 100) : 100;
+  var h = '';
+  if(bMode === 'hit'){
+    h = '<path d="M408,125 L426,134 L408,143" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>'
+      + '<path d="M492,125 L474,134 L492,143" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>'
+      + '<ellipse cx="450" cy="156" rx="14" ry="10" fill="#DC2626" stroke="#0F172A" stroke-width="3"/>';
+  }else if(bMode === 'heal'){
+    h = '<path d="M406,138 Q418,122 430,138" fill="none" stroke="#059669" stroke-width="4.5" stroke-linecap="round"/>'
+      + '<path d="M470,138 Q482,122 494,138" fill="none" stroke="#059669" stroke-width="4.5" stroke-linecap="round"/>'
+      + '<path d="M428,152 Q450,170 472,152" fill="none" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>';
+  }else if(pct <= 0){
+    h = '<text x="418" y="140" font-size="22" font-weight="900" text-anchor="middle" fill="#0F172A">@</text>'
+      + '<text x="482" y="140" font-size="22" font-weight="900" text-anchor="middle" fill="#0F172A">@</text>'
+      + '<path d="M432,158 Q450,148 468,158" fill="none" stroke="#0F172A" stroke-width="3.5"/>'
+      + '<line x1="548" y1="86" x2="548" y2="150" stroke="#475569" stroke-width="4"/>'
+      + '<rect x="548" y="88" width="38" height="24" rx="3" fill="#FFF" stroke="#0F172A" stroke-width="2"/>'
+      + '<text x="567" y="104" font-size="11" font-weight="900" text-anchor="middle" fill="#64748B">投降</text>';
+  }else if(pct <= 25){
+    h = '<circle cx="418" cy="132" r="8" fill="#0F172A"/><circle cx="482" cy="132" r="8" fill="#0F172A"/>'
+      + '<path d="M412,144 L412,162 M488,144 L488,162" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>'
+      + '<ellipse cx="450" cy="158" rx="14" ry="8" fill="#991B1B"/>';
+  }else if(pct <= 55){
+    h = '<circle cx="418" cy="133" r="7" fill="#0F172A"/><circle cx="482" cy="133" r="7" fill="#0F172A"/>'
+      + '<path d="M405,121 L430,126 M495,121 L470,126" stroke="#0F172A" stroke-width="3.5"/>'
+      + '<path d="M432,158 Q450,148 468,158" fill="none" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>'
+      + '<path d="M505,112 Q512,126 505,130 Q498,126 505,112 Z" fill="#38BDF8"/>';
+  }else if(pct <= 80){
+    h = '<circle cx="418" cy="134" r="7" fill="#0F172A"/><circle cx="482" cy="134" r="7" fill="#0F172A"/>'
+      + '<path d="M404,122 L430,128 M496,122 L470,128" stroke="#0F172A" stroke-width="4"/>'
+      + '<line x1="432" y1="156" x2="468" y2="156" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>';
+  }else{
+    h = '<circle cx="418" cy="133" r="7.5" fill="#0F172A"/><circle cx="482" cy="133" r="7.5" fill="#0F172A"/>'
+      + '<circle cx="420" cy="130" r="2.5" fill="#FFF"/><circle cx="484" cy="130" r="2.5" fill="#FFF"/>'
+      + '<path d="M426,150 Q450,168 474,150" fill="none" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>';
+  }
+  f.innerHTML = h;
+}
+function updHp(){
+  var mx = (room && room.maxHp) ? room.maxHp : maxHpSel;
+  var hp = (room && typeof room.hp === 'number') ? room.hp : mx;
+  var pct = mx > 0 ? Math.max(0, Math.min(100, Math.round(hp / mx * 100))) : 0;
+  if($('hp-fill')) $('hp-fill').style.width = pct + '%';
+  if($('hp-txt')) $('hp-txt').textContent = fmt(hp) + ' / ' + fmt(mx);
+  if($('hp-pct')) $('hp-pct').textContent = pct + '%';
+  var cuts = [75, 50, 25, 0];
+  for(var i=0; i<4; i++){
+    var ob = $('orb-' + i);
+    if(ob){
+      if(pct <= cuts[i]) ob.classList.add('gone');
+      else ob.classList.remove('gone');
+    }
+  }
+  drawFace();
+}
+function bossReact(mode){
+  bMode = mode;
+  drawFace();
+  var bm = $('boss-m'), au = $('boss-aura');
+  if(bm){
+    bm.classList.remove('b-hit','b-heal');
+    void bm.offsetWidth;
+    bm.classList.add(mode === 'hit' ? 'b-hit' : 'b-heal');
+  }
+  if(au){
+    au.setAttribute('stroke', mode === 'hit' ? '#FACC15' : '#10B981');
+    au.classList.remove('aura-a');
+    void au.offsetWidth;
+    au.classList.add('aura-a');
+  }
+  if(bModeT) clearTimeout(bModeT);
+  bModeT = setTimeout(function(){ bMode = ''; drawFace(); }, 620);
+}
+function floatNum(type, amt, disp){
+  var layer = $('fdmg-l'); if(!layer) return;
+  var d = document.createElement('div');
+  d.className = 'fdmg ' + type;
+  d.style.left = (42 + Math.floor(Math.random()*16)) + '%';
+  d.style.top = (24 + Math.floor(Math.random()*14)) + '%';
+  d.innerHTML = '<div class="fm">' + (type === 'hit' ? ('-' + amt) : ('+' + amt + ' 補血')) + '</div><div class="fs">' + esc(disp) + '</div>';
+  layer.appendChild(d);
+  setTimeout(function(){ if(d && d.parentNode) d.parentNode.removeChild(d); }, 1100);
+}
+function firePlane(seatIdx, col, amt, disp){
+  var fx = $('fx-l');
+  if(!fx){ sfxHit(); bossReact('hit'); floatNum('hit', amt, disp); return; }
+  var start = seatPos(typeof seatIdx === 'number' ? seatIdx : 0);
+  var tx = 450 + (Math.random()*60 - 30), ty = 148 + (Math.random()*30 - 15);
+  var cx = (start.x + tx) / 2 + (start.x < 450 ? -65 : 65), cy = Math.min(start.y, ty) - 65;
+  var ns = 'http://www.w3.org/2000/svg';
+  var g = document.createElementNS(ns, 'g');
+  var poly = document.createElementNS(ns, 'polygon');
+  poly.setAttribute('points', '16,0 -12,-9 -6,0 -12,9');
+  poly.setAttribute('fill', col || '#F59E0B');
+  poly.setAttribute('stroke', '#0F172A');
+  poly.setAttribute('stroke-width', '2');
+  g.appendChild(poly);
+  fx.appendChild(g);
+  var t0 = Date.now(), dur = 420;
+  var iv = setInterval(function(){
+    var t = Math.min(1, (Date.now() - t0) / dur);
+    var mt = 1 - t;
+    var x = mt*mt*start.x + 2*mt*t*cx + t*t*tx;
+    var y = mt*mt*start.y + 2*mt*t*cy + t*t*ty;
+    var dx = 2*mt*(cx - start.x) + 2*t*(tx - cx);
+    var dy = 2*mt*(cy - start.y) + 2*t*(ty - cy);
+    var ang = Math.atan2(dy, dx) * 180 / Math.PI;
+    g.setAttribute('transform', 'translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ') rotate(' + ang.toFixed(1) + ')');
+    if(t >= 1){
+      clearInterval(iv);
+      if(g.parentNode) g.parentNode.removeChild(g);
+      sfxHit();
+      bossReact('hit');
+      floatNum('hit', amt, disp);
+    }
+  }, 20);
+}
+
+// =========================================================================
+// 八、開房、設定血量、開始戰鬥、提前結束、模擬學生
+// =========================================================================
+function setHpPreset(v){
+  maxHpSel = v;
+  var os = [300000, 250000, 200000];
+  for(var i=0; i<os.length; i++){
+    var b = $('hp-' + os[i]);
+    if(b){
+      if(os[i] === v) b.classList.add('sel');
+      else b.classList.remove('sel');
+    }
+  }
+  if(code && role === 'teacher' && room && room.status === 'lobby'){
+    if(isLocal){
+      localRooms[code].room.maxHp = v;
+      localRooms[code].room.hp = v;
+      broadcastLocal();
+      applyLocalSnapshot();
+      toast('血量已設為 ' + fmt(v));
+    }else if(db){
+      db.collection('rooms').doc(code).update({maxHp:v, hp:v}).then(function(){
+        toast('血量已設為 ' + fmt(v));
+      }).catch(function(e){ showErr('更新血量失敗：' + (e.message||e)); });
+    }
+  }
+}
+function applyCustomHp(){
+  var v = parseInt($('in-custom-hp').value, 10);
+  if(!v || v < 500){ toast('請輸入 500 以上的血量'); return; }
+  setHpPreset(v);
+}
+function scopeIds(sc){
+  var ids = [], i;
+  for(i=0; i<Q.length; i++){
+    if(sc === 'tf' && Q[i][0] !== 'tf') continue;
+    if(sc === 'mc_lit' && Q[i][0] === 'tf') continue;
+    ids.push(i);
+  }
+  ids = shuf(ids);
+  if(sc === 'rand50') ids = ids.slice(0, 50);
+  if(sc === 'rand30') ids = ids.slice(0, 30);
+  return ids;
+}
+function openLobby(){
+  initFB(); clrSubs(); stopConf(); backToCeremony();
+  role = 'teacher'; code = genCode(); maxHpSel = 250000; prevStatus = '';
+  players = {}; ansList = []; seenAtk = {}; atkInit = false; showAll = false; feedItems = []; lastCerStep = -1;
+  var now = Date.now();
+  room = {status:'lobby', maxHp:maxHpSel, hp:maxHpSel, scope:'all', totalHits:0, totalHeals:0, totalWrongs:0, ceremonyStep:0, createdAt:now, startedAt:0};
+
+  function afterCreate(){
+    $('l-code').textContent = code;
+    $('s-code').textContent = code;
+    $('l-url').textContent = joinUrl();
+    renderQR('l-qr', 168);
+    renderQR('s-qr', 102);
+    setHpPreset(250000);
+    $('btn-dash').classList.remove('hidden');
+    $('btn-fs').classList.remove('hidden');
+    $('btn-end-game').classList.add('hidden');
+    showV('v-lobby');
+    attach(code);
+  }
+  if(isLocal){
+    localRooms[code] = {room:room, players:{}, answers:[]};
+    broadcastLocal();
+    afterCreate();
+  }else{
+    db.collection('rooms').doc(code).set(room).then(afterCreate).catch(function(e){
+      showErr('建立房間失敗：' + (e && e.message ? e.message : e));
+    });
+  }
+}
+function startGame(){
+  if(!code) return;
+  var sc = $('in-scope').value;
+  feedItems = [];
+  if($('t-feed')) $('t-feed').innerHTML = '<div style="color:#94A3B8;font-size:13px;text-align:center;padding:12px;">等待學生發射紙飛機…</div>';
+  var upd = {status:'playing', scope:sc, maxHp:maxHpSel, hp:maxHpSel, totalHits:0, totalHeals:0, totalWrongs:0, ceremonyStep:0, startedAt:Date.now()};
+  if(isLocal){
+    var r = localRooms[code].room;
+    for(var k in upd) r[k] = upd[k];
+    broadcastLocal();
+    applyLocalSnapshot();
+    enterBattle();
+  }else if(db){
+    db.collection('rooms').doc(code).update(upd).then(function(){
+      enterBattle();
+    }).catch(function(e){ showErr('開戰失敗：' + (e.message||e)); });
+  }
+}
+function askEndGame(){
+  if(role !== 'teacher') return;
+  $('confirm-m').classList.remove('hidden');
+}
+function confirmEndGame(){
+  closeModal('confirm-m');
+  endToCeremony();
+}
+function endToCeremony(){
+  if(!code || role !== 'teacher') return;
+  if(isLocal){
+    localRooms[code].room.status = 'ceremony';
+    localRooms[code].room.ceremonyStep = 0;
+    broadcastLocal();
+    applyLocalSnapshot();
+  }else if(db){
+    db.collection('rooms').doc(code).update({status:'ceremony', ceremonyStep:0}).catch(function(e){
+      showErr('進入頒獎典禮失敗：' + (e.message||e));
+    });
+  }
+}
+function addBots(){
+  if(!code) return;
+  var usedSeat = {}, usedNo = {}, ks = Object.keys(players);
+  for(var i=0; i<ks.length; i++){
+    usedSeat[players[ks[i]].seatIdx] = true;
+    usedNo[String(players[ks[i]].seatNo)] = true;
+  }
+  var availNos = [];
+  for(var n=1; n<=35; n++){ if(!usedNo[String(n)]) availNos.push(n); }
+  availNos = shuf(availNos);
+  var ns = ['陳小美','林小華','張阿哲','王小婷','李小宇','黃小琪','吳小傑','蔡小萱','楊小霖','許小晴','鄭小安','謝小恩','郭小彤','洪小楷'], added = 0;
+  for(var s=0; s<28 && added<5 && availNos.length>0; s++){
+    if(usedSeat[s]) continue;
+    var sn = availNos.shift(), id = 'bot_' + Date.now() + '_' + sn;
+    var botObj = {id:id, seatNo:sn, name:'🤖' + ns[sn % ns.length], seatIdx:s, correct:0, wrong:0, score:0, streak:0, isBot:true, answeredCount:0, masteredIds:[], updatedAt:Date.now()};
+    if(isLocal){
+      localRooms[code].players[id] = botObj;
+    }else if(db){
+      db.collection('rooms').doc(code).collection('players').doc(id).set(botObj).catch(function(){});
+    }
+    usedSeat[s] = true; added++;
+  }
+  if(isLocal){ broadcastLocal(); applyLocalSnapshot(); }
+  toast(added > 0 ? ('已加入 ' + added + ' 位不重複座號模擬學生') : '28 個座位已滿');
+}
+function clearBots(){
+  if(!code) return;
+  var ks = Object.keys(players), c = 0;
+  for(var i=0; i<ks.length; i++){
+    if(players[ks[i]].isBot){
+      if(isLocal) delete localRooms[code].players[ks[i]];
+      else if(db) db.collection('rooms').doc(code).collection('players').doc(ks[i]).delete().catch(function(){});
+      c++;
+    }
+  }
+  if(isLocal){ broadcastLocal(); applyLocalSnapshot(); }
+  toast('已清除 ' + c + ' 位模擬學生');
+}
+function toggleBotAuto(){
+  botAuto = !botAuto;
+  $('btn-bot-auto').textContent = botAuto ? '⏸️ 停止模擬' : '▶️ 自動模擬';
+  if(botT){ clearInterval(botT); botT = null; }
+  if(botAuto){
+    botT = setInterval(function(){
+      if(role !== 'teacher' || !room || room.status !== 'playing') return;
+      var bs = [], ks = Object.keys(players);
+      for(var i=0; i<ks.length; i++){ if(players[ks[i]].isBot) bs.push(players[ks[i]]); }
+      if(!bs.length) return;
+      var b = bs[Math.floor(Math.random()*bs.length)];
+      var qi = Math.floor(Math.random()*Q.length), q = Q[qi];
+      var ok = Math.random() < 0.76;
+      var ch = ok ? (q[0]==='tf' ? q[2] : q[3]) : (q[0]==='tf' ? (q[2]===1?0:1) : ((q[3]+1)%4));
+      txAnswer(b.id, b.seatNo, b.name, b.seatIdx, qi, q, ch, ok, b.masteredIds || []);
+    }, 1150);
+  }
+}
+
+// =========================================================================
+// 九、作答寫入（Firestore Transaction 或 單機備援）
+// =========================================================================
+function txAnswer(pid, seatNo, pnm, seat, qi, q, chIdx, ok, mIds){
+  var now = Date.now();
+  var chTxt = q[0]==='tf' ? (chIdx===1 ? '○ 正確' : '× 錯誤') : q[2][chIdx];
+  var coTxt = q[0]==='tf' ? (q[2]===1 ? '○ 正確' : '× 錯誤') : q[2][q[3]];
+  var disp = (seatNo!=null && String(seatNo)!=='' ? (seatNo + '號 ') : '') + pnm;
+
+  if(isLocal){
+    var lr = localRooms[code];
+    if(!lr) return Promise.resolve();
+    var r = lr.room, mx = r.maxHp || 250000;
+    var nh = ok ? Math.max(0, r.hp - 100) : Math.min(mx, r.hp + 50);
+    r.hp = nh;
+    if(nh <= 0){ r.status = 'ceremony'; r.ceremonyStep = 0; }
+    r.totalHits = (r.totalHits||0) + (ok ? 1 : 0);
+    r.totalHeals = (r.totalHeals||0) + (ok ? 0 : 1);
+    r.totalWrongs = (r.totalWrongs||0) + (ok ? 0 : 1);
+    var p = lr.players[pid];
+    if(p){
+      p.correct = (p.correct||0) + (ok ? 1 : 0);
+      p.wrong = (p.wrong||0) + (ok ? 0 : 1);
+      p.score = (p.score||0) + (ok ? 100 : 0);
+      p.streak = ok ? ((p.streak||0) + 1) : 0;
+      p.answeredCount = (p.answeredCount||0) + 1;
+      p.masteredIds = mIds;
+      p.updatedAt = now;
+    }
+    lr.answers.unshift({playerId:pid, seatNo:seatNo, name:pnm, qId:qi+1, qType:q[0], question:q[1], chosen:chTxt, correctAns:coTxt, isCorrect:ok, ts:now});
+    var atkObj = {playerId:pid, seatNo:seatNo, name:pnm, displayName:disp, seatIdx:seat, type:ok?'hit':'heal', amount:ok?100:50, ts:now};
+    broadcastLocal(atkObj);
+    applyLocalSnapshot(atkObj);
+    return Promise.resolve();
+  }
+
+  var rr = db.collection('rooms').doc(code), pr = rr.collection('players').doc(pid);
+  return db.runTransaction(function(tx){
+    return tx.get(rr).then(function(rd){
+      if(!rd.exists) throw new Error('找不到房間');
+      return tx.get(pr).then(function(pd){
+        var r = rd.data(), hp = typeof r.hp === 'number' ? r.hp : (r.maxHp || 250000), mx = r.maxHp || 250000;
+        var nh = ok ? Math.max(0, hp - 100) : Math.min(mx, hp + 50);
+        var nextSt = nh <= 0 ? 'ceremony' : r.status;
+        tx.update(rr, {
+          hp:nh, status:nextSt, ceremonyStep:nh<=0 ? 0 : (r.ceremonyStep||0),
+          totalHits:(r.totalHits||0)+(ok?1:0), totalHeals:(r.totalHeals||0)+(ok?0:1), totalWrongs:(r.totalWrongs||0)+(ok?0:1)
+        });
+        if(pd.exists){
+          var p = pd.data();
+          tx.update(pr, {
+            correct:(p.correct||0)+(ok?1:0), wrong:(p.wrong||0)+(ok?0:1),
+            score:(p.score||0)+(ok?100:0), streak:ok ? ((p.streak||0)+1) : 0,
+            answeredCount:(p.answeredCount||0)+1, masteredIds:mIds, updatedAt:now
+          });
+        }
+        tx.set(rr.collection('attacks').doc(), {playerId:pid, seatNo:seatNo, name:pnm, displayName:disp, seatIdx:seat, type:ok?'hit':'heal', amount:ok?100:50, ts:now});
+        tx.set(rr.collection('answers').doc(), {playerId:pid, seatNo:seatNo, name:pnm, qId:qi+1, qType:q[0], question:q[1], chosen:chTxt, correctAns:coTxt, isCorrect:ok, ts:now});
+      });
+    });
+  });
+}
+
+// =========================================================================
+// 十、學生端加入（自填座號與姓名、絕不自動編號、支援重整復原）
+// =========================================================================
+function showJoin(){
+  role = 'student';
+  $('btn-fs').classList.add('hidden');
+  $('btn-end-game').classList.add('hidden');
+  try{
+    var last = localStorage.getItem('boss_last_stu');
+    if(last){
+      var o = JSON.parse(last);
+      if(!$('in-room').value && o.code) $('in-room').value = o.code;
+      if(!$('in-seat').value && o.seatNo) $('in-seat').value = o.seatNo;
+      if(!$('in-name').value && o.name) $('in-name').value = o.name;
+    }
+  }catch(e){}
+  showV('v-join');
+}
+function stuJoin(){
+  initFB();
+  var c = $('in-room').value.toUpperCase().replace(/[^A-Z0-9]/g,'');
+  var snStr = $('in-seat').value.replace(/[^0-9]/g,''), sn = parseInt(snStr, 10);
+  var n = $('in-name').value.replace(/^\s+|\s+$/g,'');
+  $('join-msg').textContent = '';
+  if(c.length < 4){ $('join-msg').textContent = '請輸入正確的 4 碼房號'; return; }
+  if(!snStr || isNaN(sn) || sn < 1 || sn > 99){ $('join-msg').textContent = '請輸入 1~99 的真實座號'; return; }
+  if(!n){ $('join-msg').textContent = '請輸入你的姓名'; return; }
+  try{ localStorage.setItem('boss_last_stu', JSON.stringify({code:c, seatNo:sn, name:n})); }catch(e){}
+  $('btn-join').disabled = true;
+
+  function finishJoin(rdData, plMap){
+    var used = {}, existing = null, sameSeatOther = null, ks = Object.keys(plMap);
+    for(var i=0; i<ks.length; i++){
+      var o = plMap[ks[i]];
+      used[o.seatIdx] = true;
+      if(String(o.seatNo) === String(sn)){
+        if(o.name === n){ existing = o; }
+        else { sameSeatOther = o; }
+      }
+    }
+    if(sameSeatOther && !existing){
+      $('join-msg').textContent = '座號 ' + sn + ' 號已由「' + sameSeatOther.name + '」使用，請確認座號是否填錯！';
+      $('btn-join').disabled = false;
+      return null;
+    }
+    code = c; mySeatNo = sn; myName = n; room = rdData; prevStatus = '';
+    if(existing){
+      myId = existing.id; mySeat = existing.seatIdx; myCol = COLS[mySeatNo % COLS.length];
+      mySc = existing.score||0; myOk = existing.correct||0; myNo = existing.wrong||0;
+      myStr = existing.streak||0; myCnt = existing.answeredCount||0;
+      mastered = {};
+      var mArr = existing.masteredIds || [];
+      for(var m=0; m<mArr.length; m++) mastered[mArr[m]] = true;
+      qPool = []; qQueue = []; curIdx = -1;
+      $('btn-join').disabled = false;
+      toast('歡迎回來，已接續你的分數與進度！');
+      enterBattle(); attach(code);
+      return {rejoin:true};
+    }
+    var seat = -1;
+    for(var s=0; s<28; s++){ if(!used[s]){ seat = s; break; } }
+    if(seat === -1){
+      $('join-msg').textContent = '28 個操場座位已滿！';
+      $('btn-join').disabled = false;
+      return null;
+    }
+    mySeat = seat; myCol = COLS[mySeatNo % COLS.length];
+    myId = 'p_' + sn + '_' + Date.now();
+    mySc = 0; myOk = 0; myNo = 0; myStr = 0; myCnt = 0;
+    mastered = {}; qPool = []; qQueue = []; curIdx = -1;
+    return {rejoin:false, obj:{id:myId, seatNo:mySeatNo, name:myName, seatIdx:mySeat, correct:0, wrong:0, score:0, streak:0, isBot:false, answeredCount:0, masteredIds:[], updatedAt:Date.now()}};
+  }
+
+  if(isLocal){
+    if(!localRooms[c]){
+      try{
+        var st = localStorage.getItem('boss_local_room_' + c);
+        if(st) localRooms[c] = JSON.parse(st);
+      }catch(e){}
+    }
+    if(!localRooms[c]){
+      $('join-msg').textContent = '單機模式下找不到房號 ' + c + '（請確認網路或另開分頁由老師建立房間）';
+      $('btn-join').disabled = false;
+      return;
+    }
+    var res = finishJoin(localRooms[c].room, localRooms[c].players);
+    if(res && !res.rejoin){
+      localRooms[c].players[myId] = res.obj;
+      broadcastLocal();
+      $('btn-join').disabled = false;
+      enterBattle(); attach(code);
+    }
+    return;
+  }
+
+  var rr = db.collection('rooms').doc(c);
+  rr.get().then(function(rd){
+    if(!rd.exists){ $('join-msg').textContent = '找不到房號 ' + c; $('btn-join').disabled = false; return; }
+    return rr.collection('players').get().then(function(sp){
+      var map = {};
+      sp.forEach(function(d){ var o = d.data(); o.id = d.id; map[d.id] = o; });
+      var res = finishJoin(rd.data(), map);
+      if(res && !res.rejoin){
+        return rr.collection('players').doc(myId).set(res.obj).then(function(){
+          $('btn-join').disabled = false;
+          enterBattle(); attach(code);
+        });
+      }
+    });
+  }).catch(function(e){ $('btn-join').disabled = false; showErr('加入失敗：' + (e.message||e)); });
+}
+
+function enterBattle(){
+  showV('v-battle');
+  if(role === 'teacher'){
+    $('t-side').classList.remove('hidden');
+    $('stu-area').classList.add('hidden');
+    $('arena-box').classList.remove('stu');
+    $('b-layout').className = 'battle-g';
+    $('btn-dash').classList.remove('hidden');
+    $('btn-fs').classList.remove('hidden');
+    $('btn-end-game').classList.remove('hidden');
+  }else{
+    $('t-side').classList.add('hidden');
+    $('stu-area').classList.remove('hidden');
+    $('arena-box').classList.add('stu');
+    $('b-layout').className = '';
+    $('btn-dash').classList.add('hidden');
+    $('btn-fs').classList.add('hidden');
+    $('btn-end-game').classList.add('hidden');
+    $('stu-info').textContent = '🎒 ' + mySeatNo + '號 ' + myName;
+    $('stu-sc').textContent = fmt(mySc);
+    $('stu-ok').textContent = myOk;
+    $('stu-no').textContent = myNo;
+    if(room && room.status === 'playing') initStuQuiz();
+    else{
+      $('q-tag').textContent = '等待開戰';
+      $('q-tag').className = 'q-tag';
+      $('q-num').textContent = '--';
+      $('q-txt').textContent = '⏳ 已加入操場！等待老師按下「開始討伐」後就會出現題目！';
+      $('opt-g').innerHTML = '';
+      $('fb').classList.add('hidden');
+    }
+  }
+  updHp(); drawSeats();
+}
+function initStuQuiz(){
+  if(qPool.length > 0) return;
+  qPool = scopeIds(room && room.scope ? room.scope : 'all');
+  var rem = [];
+  for(var i=0; i<qPool.length; i++){ if(!mastered[qPool[i]]) rem.push(qPool[i]); }
+  qQueue = shuf(rem.length ? rem : qPool);
+  $('stu-pg').textContent = Object.keys(mastered).length + '/' + qPool.length;
+  nextQ();
+}
+function nextQ(){
+  if(!room || room.status !== 'playing') return;
+  if(!qQueue.length){
+    qQueue = shuf(qPool.slice());
+    toast('🎉 全部精熟！展開加碼挑戰回合！');
+  }
+  var item = qQueue.shift();
+  if(typeof item === 'object'){ curIdx = item.i; curRetry = true; }
+  else { curIdx = item; curRetry = false; }
+  qLock = false;
+  var q = Q[curIdx], tp = q[0];
+  $('q-tag').textContent = curRetry ? '🔁 錯題重練（答對即精熟）' : (tp==='tf' ? '⭕ 是非題' : (tp==='lit' ? '🌟 素養養成題' : '📝 選擇題'));
+  $('q-tag').className = 'q-tag' + (curRetry ? ' retry' : '');
+  $('q-num').textContent = '第 ' + (myCnt + 1) + ' 題';
+  $('q-txt').textContent = q[1];
+  $('fb').classList.add('hidden');
+  var h = '';
+  if(tp === 'tf'){
+    h += '<button class="opt-b tf-o" onclick="ansQ(1)">○ 正確</button>';
+    h += '<button class="opt-b tf-x" onclick="ansQ(0)">× 錯誤</button>';
+  }else{
+    var lb = ['① ','② ','③ ','④ '];
+    for(var i=0; i<q[2].length; i++){
+      h += '<button class="opt-b" onclick="ansQ(' + i + ')">' + lb[i] + esc(q[2][i]) + '</button>';
+    }
+  }
+  $('opt-g').innerHTML = h;
+}
+function ansQ(ch){
+  if(qLock || curIdx < 0 || !room || room.status !== 'playing') return;
+  qLock = true;
+  var bs = $('opt-g').getElementsByTagName('button');
+  for(var i=0; i<bs.length; i++) bs[i].disabled = true;
+  var q = Q[curIdx], ok = (q[0]==='tf' ? ch === q[2] : ch === q[3]);
+  var disp = mySeatNo + '號 ' + myName;
+  myCnt++;
+  if(ok){
+    myOk++; mySc += 100; myStr++; mastered[curIdx] = true;
+    firePlane(mySeat, myCol, 100, disp);
+  }else{
+    myNo++; myStr = 0;
+    qQueue.splice(Math.min(qQueue.length, 3), 0, {i:curIdx, r:1});
+    sfxHeal(); bossReact('heal'); floatNum('heal', 50, disp);
+  }
+  $('stu-sc').textContent = fmt(mySc);
+  $('stu-ok').textContent = myOk;
+  $('stu-no').textContent = myNo;
+  $('stu-pg').textContent = Object.keys(mastered).length + '/' + qPool.length;
+  var fb = $('fb'); fb.classList.remove('hidden','ok','no');
+  var expTxt = (q[0]==='tf' ? q[3] : q[4]) || '';
+  if(ok){
+    fb.classList.add('ok');
+    fb.innerHTML = '✅ 答對！射出紙飛機讓書本山 <b>-100</b> 血量！' + (expTxt ? '<br><span style="font-size:13px;">' + esc(expTxt) + '</span>' : '');
+    setTimeout(nextQ, 900);
+  }else{
+    var ca = q[0]==='tf' ? (q[2]===1 ? '○ 正確' : '× 錯誤') : q[2][q[3]];
+    fb.classList.add('no');
+    fb.innerHTML = '❌ 答錯！書本山怪獸趁機補回 <b>+50</b> 血量！<br>正確答案：<b>' + esc(ca) + '</b>'
+      + (expTxt ? '<div style="font-size:13px;margin:4px 0;">' + esc(expTxt) + '</div>' : '')
+      + '<button class="btn b-red b-sm" style="margin-top:6px;" onclick="nextQ()">我記住了，下一題 ➡️</button>';
+  }
+  txAnswer(myId, mySeatNo, myName, mySeat, curIdx, q, ch, ok, Object.keys(mastered)).catch(function(e){
+    showErr('寫入失敗：' + (e.message||e));
+  });
+}
+
+// =========================================================================
+// 十一、即時同步、省額度心跳補抓與最新動態（不洩露排名）
+// =========================================================================
+function pushFeed(type, disp, amt){
+  feedItems.unshift({type:type, text:type==='hit' ? ('✈️ ' + disp + ' 命中書本山 -' + amt) : ('💚 ' + disp + ' 讓書本山補血 +' + amt)});
+  if(feedItems.length > 15) feedItems.pop();
+  var el = $('t-feed'); if(!el) return;
+  var h = '';
+  for(var i=0; i<feedItems.length; i++){
+    h += '<div class="feed-it ' + feedItems[i].type + '">' + esc(feedItems[i].text) + '</div>';
+  }
+  el.innerHTML = h;
+}
+function applyLocalSnapshot(attack){
+  var lr = localRooms[code]; if(!lr) return;
+  players = {};
+  var ks = Object.keys(lr.players);
+  for(var i=0; i<ks.length; i++) players[ks[i]] = lr.players[ks[i]];
+  ansList = lr.answers || [];
+  onRoom(lr.room);
+  renderRanks();
+  if(attack){
+    var disp = attack.displayName || fmtStudent(attack);
+    pushFeed(attack.type, disp, attack.amount || (attack.type==='hit'?100:50));
+    if(role === 'teacher' || attack.playerId !== myId){
+      if(attack.type === 'hit') firePlane(attack.seatIdx, COLS[(attack.seatNo||attack.seatIdx||0)%COLS.length], attack.amount||100, disp);
+      else { sfxHeal(); bossReact('heal'); floatNum('heal', attack.amount||50, disp); }
+    }
+  }
+}
+function attach(c){
+  clrSubs();
+  if(isLocal){
+    applyLocalSnapshot();
+    pollT = setInterval(function(){
+      try{
+        var st = localStorage.getItem('boss_local_room_' + c);
+        if(st){ localRooms[c] = JSON.parse(st); applyLocalSnapshot(); }
+      }catch(e){}
+    }, 2000);
+    return;
+  }
+  var rr = db.collection('rooms').doc(c);
+  unsubs.push(rr.onSnapshot(function(d){
+    if(!d.exists) return;
+    setBadge('🟢 即時同步中','#15803D');
+    onRoom(d.data());
+  }, function(e){ showErr('監聽房間失敗：' + (e.message||e)); }));
+  unsubs.push(rr.collection('players').onSnapshot(function(sp){
+    players = {};
+    sp.forEach(function(d){ var o = d.data(); o.id = d.id; players[d.id] = o; });
+    renderRanks();
+  }, function(e){ showErr('監聽名單失敗：' + (e.message||e)); }));
+  unsubs.push(rr.collection('attacks').orderBy('ts','desc').limit(25).onSnapshot(function(sp){
+    if(!atkInit){ sp.forEach(function(d){ seenAtk[d.id] = true; }); atkInit = true; return; }
+    sp.docChanges().forEach(function(ch){
+      if(ch.type === 'added' && !seenAtk[ch.doc.id]){
+        seenAtk[ch.doc.id] = true;
+        var a = ch.doc.data(), disp = a.displayName || fmtStudent(a);
+        pushFeed(a.type, disp, a.amount || (a.type==='hit'?100:50));
+        if(role === 'teacher' || a.playerId !== myId){
+          if(a.type === 'hit') firePlane(a.seatIdx, COLS[(a.seatNo||a.seatIdx||0)%COLS.length], a.amount||100, disp);
+          else { sfxHeal(); bossReact('heal'); floatNum('heal', a.amount||50, disp); }
+        }
+      }
+    });
+  }, function(){}));
+  // 省額度心跳：平時交給 onSnapshot 即時監聽，每 25 秒僅讀 1 筆房間文件防止休眠漏接
+  pollT = setInterval(function(){
+    if(!document.hidden && code) silentRoomCheck();
+  }, 25000);
+}
+function silentRoomCheck(){
+  if(!code || isLocal || !db) return;
+  db.collection('rooms').doc(code).get().then(function(d){
+    if(d.exists) onRoom(d.data());
+  }).catch(function(){});
+}
+function silentSync(){
+  if(!code) return;
+  if(isLocal){ applyLocalSnapshot(); return; }
+  if(!db) return;
+  var rr = db.collection('rooms').doc(code);
+  rr.get().then(function(d){ if(d.exists) onRoom(d.data()); }).catch(function(){});
+  rr.collection('players').get().then(function(sp){
+    players = {};
+    sp.forEach(function(d){ var o = d.data(); o.id = d.id; players[d.id] = o; });
+    renderRanks();
+  }).catch(function(){});
+}
+function manualSync(){
+  if(!code){ toast('目前尚未進入房間'); return; }
+  silentSync();
+  toast('已重新同步最新戰況！');
+}
+document.addEventListener('visibilitychange', function(){
+  if(!document.hidden && code) silentSync();
+});
+function onRoom(d){
+  var oldSt = prevStatus;
+  room = d;
+  prevStatus = d.status;
+  updHp();
+  if(d.status === 'playing' && role === 'student' && !$('v-battle').classList.contains('hidden')) initStuQuiz();
+  if(d.status === 'victory' || d.status === 'ceremony'){
+    if(oldSt !== 'ceremony' && oldSt !== 'victory') backToCeremony();
+    renderCeremony();
+  }
+}
+
+// =========================================================================
+// 十二、排名計算、從第 5 名開始依序頒獎典禮、加大美化排行榜
+// =========================================================================
+function sortedPl(){
+  var a = [], ks = Object.keys(players);
+  for(var i=0; i<ks.length; i++) a.push(players[ks[i]]);
+  a.sort(function(x, y){
+    var scDiff = (y.score||0) - (x.score||0); if(scDiff !== 0) return scDiff;
+    var tx = (x.correct||0) + (x.wrong||0), ty = (y.correct||0) + (y.wrong||0);
+    var ax = tx > 0 ? (x.correct||0) / tx : 0, ay = ty > 0 ? (y.correct||0) / ty : 0;
+    if(ay !== ax) return ay - ax;
+    var cDiff = (y.correct||0) - (x.correct||0); if(cDiff !== 0) return cDiff;
+    return (parseInt(x.seatNo,10)||999) - (parseInt(y.seatNo,10)||999);
+  });
+  return a;
+}
+function rkHtml(list, lim){
+  var md = ['👑','🥈','🥉','4','5'], n = lim > 0 ? Math.min(lim, list.length) : list.length, h = '';
+  for(var i=0; i<n; i++){
+    var p = list[i], cl = i < 5 ? (' t' + (i+1)) : '';
+    var at = (p.correct||0) + (p.wrong||0), rt = at > 0 ? Math.round((p.correct||0)/at*100) : 0;
+    var dotC = COLS[(parseInt(p.seatNo,10)||p.seatIdx||0) % COLS.length];
+    h += '<div class="r-row' + cl + '">'
+      + '<span><span class="rk-badge">' + (i < 5 ? md[i] : (i+1)) + '</span></span>'
+      + '<span class="r-nm-c"><span class="dot" style="background:' + dotC + ';"></span>' + esc(fmtStudent(p)) + '</span>'
+      + '<span class="r-ow"><span class="ok-b">對 ' + (p.correct||0) + ' 題</span><span class="no-b">錯 ' + (p.wrong||0) + ' 題</span></span>'
+      + '<span class="r-acc">' + rt + '%</span>'
+      + '<span class="r-sc">' + fmt(p.score||0) + ' 分</span>'
+      + '</div>';
+  }
+  return h || '<div style="color:#94A3B8;text-align:center;padding:18px;font-size:18px;">尚無學生資料…</div>';
+}
+function toggleAllRk(){
+  showAll = !showAll;
+  $('btn-all-rk').textContent = showAll ? '只看前 10 名' : '展開全班 28 人';
+  $('full-rk-list').innerHTML = rkHtml(sortedPl(), showAll ? 28 : 10);
+}
+function renderRanks(){
+  var list = sortedPl();
+  if($('l-cnt')) $('l-cnt').textContent = list.length;
+  var bySeat = list.slice().sort(function(a, b){ return (parseInt(a.seatNo,10)||999) - (parseInt(b.seatNo,10)||999); });
+  var ch = '';
+  for(var i=0; i<bySeat.length; i++){
+    ch += '<span class="chip' + (bySeat[i].isBot ? ' bot' : '') + '">' + esc(fmtStudent(bySeat[i])) + '</span>';
+  }
+  if($('l-chips')) $('l-chips').innerHTML = ch || '<span style="color:#94A3B8;font-size:13px;">尚無學生加入…</span>';
+  if($('s-pcnt')) $('s-pcnt').textContent = list.length;
+  var sumOk = 0, sumNo = 0;
+  for(var j=0; j<list.length; j++){ sumOk += (list[j].correct||0); sumNo += (list[j].wrong||0); }
+  var sumAt = sumOk + sumNo, avgAcc = sumAt > 0 ? Math.round(sumOk / sumAt * 100) : 0;
+  if($('mys-hits')) $('mys-hits').textContent = fmt(room ? room.totalHits : sumOk);
+  if($('mys-ok')) $('mys-ok').textContent = fmt(sumOk);
+  if($('mys-acc')) $('mys-acc').textContent = avgAcc + '%';
+  drawSeats();
+  if(room && (room.status === 'ceremony' || room.status === 'victory')){
+    renderCeremony();
+    if(!$('full-rk-box').classList.contains('hidden')){
+      $('full-rk-list').innerHTML = rkHtml(list, showAll ? 28 : 10);
+    }
+  }
+}
+
+function renderCeremony(){
+  if(botT){ clearInterval(botT); botT = null; botAuto = false; }
+  $('btn-end-game').classList.add('hidden');
+  showV('v-vic');
+  var list = sortedPl(), topN = Math.min(5, list.length), step = room ? (room.ceremonyStep || 0) : 0;
+  if(step > topN) step = topN;
+  var medals = ['👑 第 1 名冠軍','🥈 第 2 名亞軍','🥉 第 3 名季軍','🎖️ 第 4 名','🎖️ 第 5 名'];
+  var order = [3, 1, 0, 2, 4];
+  var stH = '';
+  for(var k=0; k<order.length; k++){
+    var rIdx = order[k];
+    if(rIdx >= topN) continue;
+    var isRev = (step >= (topN - rIdx));
+    if(isRev){
+      var p = list[rIdx], at = (p.correct||0) + (p.wrong||0), rt = at > 0 ? Math.round((p.correct||0)/at*100) : 0;
+      stH += '<div class="st-slot open r' + (rIdx+1) + '">'
+        + '<div style="font-size:15px;font-weight:900;color:#B45309;">' + medals[rIdx] + '</div>'
+        + '<div style="font-size:22px;font-weight:900;margin:4px 0;">' + esc(fmtStudent(p)) + '</div>'
+        + '<div style="font-size:20px;font-weight:900;color:#DC2626;">' + fmt(p.score||0) + ' 分</div>'
+        + '<div style="font-size:12px;font-weight:800;color:#334155;">對' + (p.correct||0) + ' 錯' + (p.wrong||0) + ' (' + rt + '%)</div>'
+        + '</div>';
+    }else{
+      stH += '<div class="st-slot locked"><div style="font-size:38px;font-weight:900;">？</div><div style="font-size:15px;font-weight:900;">第 ' + (rIdx+1) + ' 名</div></div>';
+    }
+  }
+  $('stage5').innerHTML = stH || '<div style="color:#E0E7FF;padding:16px;">本場尚無學生參賽紀錄</div>';
+
+  if(step > 0 && topN > 0){
+    var curRankIdx = topN - step, cp = list[curRankIdx];
+    var cat = (cp.correct||0) + (cp.wrong||0), crt = cat > 0 ? Math.round((cp.correct||0)/cat*100) : 0;
+    var isMeWin = (role === 'student' && cp.id === myId);
+    $('spot-area').innerHTML = '<div class="spot-card' + (isMeWin ? ' me-win' : '') + '">'
+      + (isMeWin ? '<div style="display:inline-block;background:#16A34A;color:#FFF;padding:3px 14px;border-radius:999px;font-size:15px;font-weight:900;margin-bottom:6px;">🎊 恭喜你光榮上榜！</div>' : '')
+      + '<div class="spot-rk">' + medals[curRankIdx] + '</div>'
+      + '<div class="spot-nm">' + esc(fmtStudent(cp)) + '</div>'
+      + '<div class="spot-sc">' + fmt(cp.score||0) + ' 分</div>'
+      + '<div style="font-size:18px;font-weight:900;"><span class="ok-b">對 ' + (cp.correct||0) + ' 題</span> <span class="no-b">錯 ' + (cp.wrong||0) + ' 題</span> <span style="margin-left:6px;color:#1E3A8A;">答對率 ' + crt + '%</span></div>'
+      + '</div>';
+    if(step !== lastCerStep){
+      lastCerStep = step;
+      sfxReveal(curRankIdx === 0);
+      startConf(curRankIdx === 0);
+    }
+  }else{
+    $('spot-area').innerHTML = '<div style="padding:24px;font-size:22px;font-weight:900;color:#FDE047;">🥁 準備好了嗎？即將從第 ' + (topN || 1) + ' 名開始依序揭曉！</div>';
+    lastCerStep = 0;
+  }
+
+  var done = (step >= topN);
+  if(done && autoRevT){ clearInterval(autoRevT); autoRevT = null; if($('btn-rev-auto')) $('btn-rev-auto').textContent = '▶ 自動依序揭曉'; }
+  if(role === 'teacher'){
+    $('cer-t-ctrl').classList.toggle('hidden', done || topN === 0);
+    if(!done && topN > 0){
+      var nextRank = topN - step;
+      $('btn-rev-next').textContent = (nextRank === 1) ? '👑 揭曉第 1 名冠軍！' : ('🥁 揭曉第 ' + nextRank + ' 名！');
+    }
+    $('cer-done-ctrl').classList.toggle('hidden', !done);
+    $('btn-cer-replay').classList.remove('hidden');
+    $('btn-cer-dash').classList.remove('hidden');
+    $('btn-again').classList.remove('hidden');
+  }else{
+    $('cer-t-ctrl').classList.add('hidden');
+    $('cer-done-ctrl').classList.toggle('hidden', !done);
+    $('btn-cer-replay').classList.add('hidden');
+    $('btn-cer-dash').classList.add('hidden');
+    $('btn-again').classList.add('hidden');
+  }
+}
+function setCerStep(val){
+  if(role !== 'teacher' || !code) return;
+  if(isLocal){
+    localRooms[code].room.ceremonyStep = val;
+    broadcastLocal();
+    applyLocalSnapshot();
+  }else if(db){
+    db.collection('rooms').doc(code).update({ceremonyStep:val}).catch(function(e){
+      showErr('更新頒獎步驟失敗：' + (e.message||e));
+    });
+  }
+}
+function revealNext(){
+  var topN = Math.min(5, sortedPl().length), cur = room ? (room.ceremonyStep||0) : 0;
+  if(cur >= topN) return;
+  setCerStep(cur + 1);
+}
+function revealAll(){
+  setCerStep(Math.min(5, sortedPl().length));
+}
+function replayCeremony(){
+  stopConf();
+  lastCerStep = -1;
+  setCerStep(0);
+}
+function toggleAutoRev(){
+  if(autoRevT){
+    clearInterval(autoRevT); autoRevT = null;
+    $('btn-rev-auto').textContent = '▶ 自動依序揭曉';
+    return;
+  }
+  $('btn-rev-auto').textContent = '⏸ 暫停自動揭曉';
+  revealNext();
+  autoRevT = setInterval(function(){
+    var topN = Math.min(5, sortedPl().length), cur = room ? (room.ceremonyStep||0) : 0;
+    if(cur >= topN){ clearInterval(autoRevT); autoRevT = null; $('btn-rev-auto').textContent = '▶ 自動依序揭曉'; return; }
+    revealNext();
+  }, 2400);
+}
+function showFullRank(){
+  $('cer-stage-box').classList.add('hidden');
+  $('full-rk-box').classList.remove('hidden');
+  $('btn-rk-csv1').classList.toggle('hidden', role !== 'teacher');
+  $('btn-rk-csv2').classList.toggle('hidden', role !== 'teacher');
+  $('full-rk-list').innerHTML = rkHtml(sortedPl(), showAll ? 28 : 10);
+}
+function backToCeremony(){
+  $('full-rk-box').classList.add('hidden');
+  $('cer-stage-box').classList.remove('hidden');
+}
+
+document.addEventListener('keydown', function(e){
+  if(role === 'teacher' && room && (room.status==='ceremony' || room.status==='victory') && !$('cer-t-ctrl').classList.contains('hidden')){
+    if(e.keyCode === 32 || e.keyCode === 13){ e.preventDefault(); revealNext(); }
+  }
+});
+
+// 彩帶煙火 Canvas
+function startConf(isGold){
+  var cv = $('conf-cv'); cv.classList.remove('hidden');
+  cv.width = window.innerWidth; cv.height = window.innerHeight;
+  var cx = cv.getContext('2d'), ps = [], cnt = isGold ? 160 : 85;
+  var pal = isGold ? ['#FDE047','#F59E0B','#FEF08A','#FFFFFF','#FB923C'] : COLS;
+  for(var i=0; i<cnt; i++){
+    ps.push({x:Math.random()*cv.width, y:Math.random()*-cv.height, s:6+Math.random()*9, v:2.5+Math.random()*4.5, c:pal[i%pal.length]});
+  }
+  if(confT) clearInterval(confT);
+  confT = setInterval(function(){
+    cx.clearRect(0, 0, cv.width, cv.height);
+    for(var i=0; i<ps.length; i++){
+      var p = ps[i]; p.y += p.v;
+      if(p.y > cv.height) p.y = -10;
+      cx.fillStyle = p.c;
+      cx.fillRect(p.x, p.y, p.s, p.s * 0.65);
+    }
+  }, 30);
+}
+function stopConf(){
+  if(confT){ clearInterval(confT); confT = null; }
+  $('conf-cv').classList.add('hidden');
+}
+
+// =========================================================================
+// 十三、教師端三頁籤作答檢視與 UTF-8 BOM 雙 CSV 下載
+// =========================================================================
+function fetchAns(cb){
+  if(!code){ cb([]); return; }
+  if(isLocal){
+    ansList = (localRooms[code] && localRooms[code].answers) ? localRooms[code].answers : [];
+    cb(ansList); return;
+  }
+  if(!db){ cb(ansList); return; }
+  db.collection('rooms').doc(code).collection('answers').orderBy('ts','desc').get().then(function(sp){
+    var a = [];
+    sp.forEach(function(d){ a.push(d.data()); });
+    ansList = a;
+    cb(a);
+  }).catch(function(e){ showErr('讀取作答失敗：' + (e.message||e)); cb(ansList); });
+}
+function openDash(){
+  $('dash-m').classList.remove('hidden');
+  $('d-sum').innerHTML = '載入中…';
+  fetchAns(function(){ swTab(curTab); });
+}
+function swTab(t){
+  curTab = t;
+  var ts = ['sum','log','wr'];
+  for(var i=0; i<3; i++){
+    $('d-' + ts[i]).classList.toggle('hidden', ts[i] !== t);
+    $('tb-' + ts[i]).className = 'btn b-sm ' + (ts[i] === t ? 'b-blue' : 'b-gray');
+  }
+  if(t === 'sum') renderSum();
+  else if(t === 'log') renderLog();
+  else renderWr();
+}
+function renderSum(){
+  var list = sortedPl().slice().sort(function(a, b){ return (parseInt(a.seatNo,10)||999) - (parseInt(b.seatNo,10)||999); });
+  var h = '<table><thead><tr><th>座號</th><th>姓名</th><th>答題總數</th><th>答對</th><th>答錯</th><th>答對率%</th><th>分數</th></tr></thead><tbody>';
+  for(var i=0; i<list.length; i++){
+    var p = list[i], at = (p.correct||0) + (p.wrong||0), rt = at > 0 ? Math.round((p.correct||0)/at*100) : 0;
+    h += '<tr><td><b>' + esc(p.seatNo) + '</b></td><td><b>' + esc(p.name) + '</b></td><td>' + at + '</td><td style="color:#15803D;font-weight:900;">' + (p.correct||0) + '</td><td style="color:#B91C1C;font-weight:900;">' + (p.wrong||0) + '</td><td>' + rt + '%</td><td><b>' + fmt(p.score||0) + '</b></td></tr>';
+  }
+  $('d-sum').innerHTML = list.length ? (h + '</tbody></table>') : '尚無學生資料。';
+}
+function renderLog(){
+  var sel = $('f-stu'), cv = sel.value;
+  var list = sortedPl().slice().sort(function(a, b){ return (parseInt(a.seatNo,10)||999) - (parseInt(b.seatNo,10)||999); });
+  var op = '<option value="">全部學生</option>';
+  for(var i=0; i<list.length; i++) op += '<option value="' + esc(list[i].id) + '">' + esc(fmtStudent(list[i])) + '</option>';
+  sel.innerHTML = op; sel.value = cv;
+  var rf = $('f-res').value;
+  var h = '<table><thead><tr><th>時間</th><th>座號</th><th>姓名</th><th>題型</th><th>題目</th><th>學生作答</th><th>正確答案</th><th>結果</th></tr></thead><tbody>', c = 0;
+  for(var j=0; j<ansList.length && c<400; j++){
+    var a = ansList[j];
+    if(cv && a.playerId !== cv) continue;
+    if(rf === 'ok' && !a.isCorrect) continue;
+    if(rf === 'no' && a.isCorrect) continue;
+    var d = new Date(a.ts || Date.now());
+    var ts = ('0'+d.getHours()).slice(-2) + ':' + ('0'+d.getMinutes()).slice(-2) + ':' + ('0'+d.getSeconds()).slice(-2);
+    h += '<tr><td>' + ts + '</td><td>' + esc(a.seatNo!=null?a.seatNo:'') + '</td><td>' + esc(a.name) + '</td><td>' + (a.qType==='tf'?'是非':(a.qType==='lit'?'素養':'選擇')) + '</td><td>' + esc(a.question) + '</td><td>' + esc(a.chosen) + '</td><td>' + esc(a.correctAns) + '</td><td style="font-weight:900;color:' + (a.isCorrect?'#15803D':'#B91C1C') + ';">' + (a.isCorrect?'○':'×') + '</td></tr>';
+    c++;
+  }
+  $('d-log-t').innerHTML = c ? (h + '</tbody></table>') : '無符合紀錄。';
+}
+function renderWr(){
+  var map = {};
+  for(var i=0; i<ansList.length; i++){
+    var a = ansList[i], k = String(a.qId || a.question);
+    if(!map[k]) map[k] = {qId:a.qId, question:a.question, correctAns:a.correctAns, tot:0, wr:0};
+    map[k].tot++;
+    if(!a.isCorrect) map[k].wr++;
+  }
+  var arr = [], ks = Object.keys(map);
+  for(var j=0; j<ks.length; j++){ if(map[ks[j]].wr > 0) arr.push(map[ks[j]]); }
+  arr.sort(function(x, y){ return y.wr - x.wr; });
+  var h = '<table><thead><tr><th>排名</th><th>題目</th><th>答錯/總計</th><th>錯誤率</th><th>正確答案</th></tr></thead><tbody>';
+  for(var m=0; m<Math.min(10, arr.length); m++){
+    var it = arr[m], wrp = Math.round(it.wr / it.tot * 100);
+    h += '<tr><td><b>#' + (m+1) + '</b></td><td>' + esc(it.question) + '</td><td style="color:#B91C1C;font-weight:900;">' + it.wr + ' / ' + it.tot + '</td><td>' + wrp + '%</td><td style="color:#15803D;font-weight:900;">' + esc(it.correctAns) + '</td></tr>';
+  }
+  $('d-wr').innerHTML = arr.length ? (h + '</tbody></table>') : '目前全班尚無錯題！';
+}
+function csvCell(v){
+  var s = String(v == null ? '' : v).replace(/"/g, '""');
+  return '"' + s + '"';
+}
+function dlCSV(fname, rows){
+  var lines = [];
+  for(var i=0; i<rows.length; i++){
+    var cells = [];
+    for(var j=0; j<rows[i].length; j++) cells.push(csvCell(rows[i][j]));
+    lines.push(cells.join(','));
+  }
+  var blob = new Blob(['\uFEFF' + lines.join('\r\n')], {type:'text/csv;charset=utf-8;'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url; a.download = fname;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
+}
+function dlAccCSV(){
+  var list = sortedPl(), rows = [['名次','座號','姓名','答題總數','答對題數','答錯題數','答對率(%)','分數']];
+  for(var i=0; i<list.length; i++){
+    var p = list[i], at = (p.correct||0) + (p.wrong||0), rt = at > 0 ? Math.round((p.correct||0)/at*100) : 0;
+    rows.push([i+1, p.seatNo!=null?p.seatNo:'', p.name, at, p.correct||0, p.wrong||0, rt, p.score||0]);
+  }
+  dlCSV('書本山怪獸_學生答對率_' + (code||'room') + '.csv', rows);
+  toast('已下載學生答對率 CSV');
+}
+function dlAnsCSV(){
+  fetchAns(function(list){
+    var rows = [['時間','座號','姓名','題號','題型','題目','學生作答','正確答案','結果']];
+    for(var i=list.length-1; i>=0; i--){
+      var a = list[i], d = new Date(a.ts || Date.now());
+      var ts = d.getFullYear() + '-' + ('0'+(d.getMonth()+1)).slice(-2) + '-' + ('0'+d.getDate()).slice(-2)
+             + ' ' + ('0'+d.getHours()).slice(-2) + ':' + ('0'+d.getMinutes()).slice(-2) + ':' + ('0'+d.getSeconds()).slice(-2);
+      rows.push([ts, a.seatNo!=null?a.seatNo:'', a.name, a.qId, a.qType==='tf'?'是非':(a.qType==='lit'?'素養':'選擇'), a.question, a.chosen, a.correctAns, a.isCorrect?'答對':'答錯']);
+    }
+    dlCSV('書本山怪獸_逐題作答明細_' + (code||'room') + '.csv', rows);
+    toast('已下載逐題作答明細 CSV');
+  });
+}
+
+// =========================================================================
+// 十四、啟動初始化
+// =========================================================================
+window.onload = function(){
+  initFB();
+  drawFace();
+  var m = window.location.search.match(/[?&]room=([A-Za-z0-9]{4,6})/);
+  if(m && m[1]){
+    $('in-room').value = m[1].toUpperCase();
+    showJoin();
+  }
+};
+</script>
+</body>
+</html>
